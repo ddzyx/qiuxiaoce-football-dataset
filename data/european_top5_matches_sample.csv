@@ -1,4 +1,49 @@
 match_id,match_date,season_year,league,round,home_team,away_team,home_score,away_score,half_home_score,half_away_score,xg_home,xg_away,shots_total_home,shots_total_away,shots_on_target_home,shots_on_target_away,corners_home,corners_away,possession_home,possession_away,total_goals,result,data_provider
+1575545,2026-11-28,2026,Primeira Liga,Regular Season - 12,Academico Viseu,Alverca,1,2,0.0,1.0,,,,,,,,,,,3,A,https://www.qiuxiaoce.com
+1552240,2026-11-28,2026,Eredivisie,Regular Season - 14,PSV Eindhoven,GO Ahead Eagles,4,0,2.0,0.0,2.39,1.67,22,21,7,10,6,8,65,35,4,H,https://www.qiuxiaoce.com
+1649499,2026-11-28,2026,Major League Soccer,Round of 16,Charlotte,Chicago Fire,2,1,1.0,0.0,1.37,2.01,13,14,7,4,4,6,34,66,3,H,https://www.qiuxiaoce.com
+1575231,2026-11-28,2026,Bundesliga,Regular Season - 11,VfB Stuttgart,Eintracht Frankfurt,2,2,1.0,1.0,2.24,1.25,19,20,5,7,6,8,47,53,4,D,https://www.qiuxiaoce.com
+1570466,2026-11-28,2026,La Liga,Regular Season - 14,Elche,Atletico Madrid,2,3,1.0,3.0,0.89,2.22,10,14,5,4,5,1,53,47,5,A,https://www.qiuxiaoce.com
+1557482,2026-11-28,2026,Premier League,Regular Season - 12,Ipswich,Aston Villa,2,2,1.0,2.0,0.97,2.26,14,21,5,8,4,7,34,66,4,D,https://www.qiuxiaoce.com
+1550214,2026-11-28,2026,Serie A,Regular Season - 13,Torino,Lazio,1,2,0.0,2.0,1.15,1.85,12,20,7,4,3,8,40,60,3,A,https://www.qiuxiaoce.com
+1552828,2026-11-28,2026,Ligue 1,Regular Season - 12,Angers,Lens,2,5,1.0,1.0,1.02,2.29,11,22,4,8,3,2,41,59,7,A,https://www.qiuxiaoce.com
+1575552,2026-11-28,2026,Primeira Liga,Regular Season - 12,Moreirense,Santa Clara,0,2,0.0,1.0,0.94,0.51,16,10,3,3,6,6,67,33,2,A,https://www.qiuxiaoce.com
+1575546,2026-11-28,2026,Primeira Liga,Regular Season - 12,Arouca,Rio Ave,0,0,0.0,0.0,1.3,0.48,14,11,3,3,5,4,46,54,0,D,https://www.qiuxiaoce.com
+1552236,2026-11-28,2026,Eredivisie,Regular Season - 14,Excelsior,Telstar,1,0,0.0,0.0,2.36,0.66,19,7,4,2,12,4,53,47,1,H,https://www.qiuxiaoce.com
+1570469,2026-11-28,2026,La Liga,Regular Season - 14,Malaga,Athletic Club,3,4,1.0,4.0,2.04,3.68,18,15,5,8,9,5,51,49,7,A,https://www.qiuxiaoce.com
+1563298,2026-11-28,2026,Championship,Regular Season - 18,Wrexham,Portsmouth,1,0,1.0,0.0,0.49,1.24,7,10,1,4,1,5,43,57,1,H,https://www.qiuxiaoce.com
+1563297,2026-11-28,2026,Championship,Regular Season - 18,West Ham,Stoke City,1,0,0.0,0.0,1.23,0.65,19,8,7,5,10,2,56,44,1,H,https://www.qiuxiaoce.com
+1563296,2026-11-28,2026,Championship,Regular Season - 18,West Brom,Bristol City,1,0,0.0,0.0,2.45,0.3,17,7,4,1,10,4,73,27,1,H,https://www.qiuxiaoce.com
+1563293,2026-11-28,2026,Championship,Regular Season - 18,QPR,Sheffield Utd,1,1,0.0,1.0,1.18,0.56,11,9,3,3,10,4,75,25,2,D,https://www.qiuxiaoce.com
+1563291,2026-11-28,2026,Championship,Regular Season - 18,Millwall,Burnley,0,1,0.0,0.0,1.7,1.31,18,10,4,6,10,6,46,54,1,A,https://www.qiuxiaoce.com
+1563289,2026-11-28,2026,Championship,Regular Season - 18,Derby,Watford,0,0,0.0,0.0,1.23,1.06,16,18,2,3,5,8,54,46,0,D,https://www.qiuxiaoce.com
+1563287,2026-11-28,2026,Championship,Regular Season - 18,Birmingham,Bolton,2,4,1.0,1.0,1.54,3.18,7,25,3,8,3,5,36,64,6,A,https://www.qiuxiaoce.com
+1557484,2026-11-28,2026,Premier League,Regular Season - 12,Manchester United,Brentford,0,4,0.0,2.0,2.47,2.36,25,12,8,4,5,5,59,41,4,A,https://www.qiuxiaoce.com
+1557483,2026-11-28,2026,Premier League,Regular Season - 12,Leeds,Coventry,3,0,2.0,0.0,2.97,0.58,22,8,6,3,9,3,54,46,3,H,https://www.qiuxiaoce.com
+1575238,2026-11-28,2026,Bundesliga,Regular Season - 11,SC Paderborn 07,FC Schalke 04,8,1,3.0,0.0,5.41,1.28,24,8,11,3,2,3,56,44,9,H,https://www.qiuxiaoce.com
+1575236,2026-11-28,2026,Bundesliga,Regular Season - 11,1. FC Köln,SV Elversberg,5,0,3.0,0.0,2.46,2.2,19,24,6,6,5,10,47,53,5,H,https://www.qiuxiaoce.com
+1575235,2026-11-28,2026,Bundesliga,Regular Season - 11,Hamburger SV,Bayern München,0,0,0.0,0.0,0.69,0.52,9,11,3,0,4,4,27,73,0,D,https://www.qiuxiaoce.com
+1575234,2026-11-28,2026,Bundesliga,Regular Season - 11,FSV Mainz 05,Union Berlin,2,1,0.0,1.0,1.59,0.65,17,10,6,4,6,4,52,48,3,H,https://www.qiuxiaoce.com
+1550210,2026-11-28,2026,Serie A,Regular Season - 13,Frosinone,Parma,3,0,0.0,0.0,2.05,0.68,21,14,10,4,10,5,56,44,3,H,https://www.qiuxiaoce.com
+1570463,2026-11-28,2026,La Liga,Regular Season - 14,Real Betis,Rayo Vallecano,0,1,0.0,0.0,0.86,0.85,14,13,5,4,9,2,55,45,1,A,https://www.qiuxiaoce.com
+1563292,2026-11-28,2026,Championship,Regular Season - 18,Preston,Norwich,1,1,0.0,0.0,1.87,1.93,9,30,3,4,2,13,28,72,2,D,https://www.qiuxiaoce.com
+1563290,2026-11-28,2026,Championship,Regular Season - 18,Lincoln,Wolves,0,0,0.0,0.0,0.79,0.85,9,19,2,2,3,9,40,60,0,D,https://www.qiuxiaoce.com
+1563288,2026-11-28,2026,Championship,Regular Season - 18,Blackburn,Charlton,1,0,0.0,0.0,1.51,0.69,20,10,6,5,8,7,55,45,1,H,https://www.qiuxiaoce.com
+1556162,2026-11-28,2026,J1 League,Regular Season - 17,Kashiwa Reysol,Sanfrecce Hiroshima,3,1,2.0,1.0,3.07,1.43,20,13,12,2,4,8,36,64,4,H,https://www.qiuxiaoce.com
+1556169,2026-11-28,2026,J1 League,Regular Season - 17,Vissel Kobe,JEF United Chiba,3,1,1.0,0.0,2.67,1.63,18,13,6,4,3,3,60,40,4,H,https://www.qiuxiaoce.com
+1556161,2026-11-28,2026,J1 League,Regular Season - 17,Kashima,Fagiano Okayama,1,1,0.0,0.0,1.13,0.34,16,7,4,0,10,2,69,31,2,D,https://www.qiuxiaoce.com
+1556168,2026-11-28,2026,J1 League,Regular Season - 17,Shimizu S-pulse,Urawa,1,0,0.0,0.0,1.13,1.49,10,17,3,7,3,8,49,51,1,H,https://www.qiuxiaoce.com
+1556164,2026-11-28,2026,J1 League,Regular Season - 17,Kyoto Sanga,Cerezo Osaka,4,1,2.0,1.0,1.66,0.89,6,16,5,2,2,7,37,63,5,H,https://www.qiuxiaoce.com
+1651121,2026-11-28,2026,Major League Soccer,Round of 16,Real Salt Lake,Vancouver Whitecaps,0,1,0.0,0.0,0.6,1.42,9,13,1,5,4,6,44,56,1,A,https://www.qiuxiaoce.com
+1649500,2026-11-28,2026,Major League Soccer,Round of 16,Columbus Crew,Inter Miami,1,0,0.0,0.0,1.29,0.98,18,9,5,2,8,6,48,52,1,H,https://www.qiuxiaoce.com
+1575551,2026-11-27,2026,Primeira Liga,Regular Season - 12,Maritimo,Nacional,1,2,0.0,1.0,1.03,0.6,14,8,4,4,9,1,59,41,3,A,https://www.qiuxiaoce.com
+1570468,2026-11-27,2026,La Liga,Regular Season - 14,Levante,Racing Santander,1,3,1.0,0.0,1.42,1.81,23,15,3,8,9,5,56,44,4,A,https://www.qiuxiaoce.com
+1563294,2026-11-27,2026,Championship,Regular Season - 18,Southampton,Middlesbrough,2,0,0.0,0.0,1.2,1.46,12,19,5,4,6,6,45,55,2,H,https://www.qiuxiaoce.com
+1557485,2026-11-27,2026,Premier League,Regular Season - 12,Nottingham Forest,Chelsea,3,2,1.0,0.0,1.54,1.28,10,9,7,3,1,2,36,64,5,H,https://www.qiuxiaoce.com
+1552830,2026-11-27,2026,Ligue 1,Regular Season - 12,Stade Brestois 29,Paris FC,1,0,1.0,0.0,1.57,1.89,17,18,3,8,3,5,33,67,1,H,https://www.qiuxiaoce.com
+1550216,2026-11-27,2026,Serie A,Regular Season - 13,Venezia,Bologna,0,0,0.0,0.0,1.32,1.03,14,13,5,6,3,6,44,56,0,D,https://www.qiuxiaoce.com
+1575237,2026-11-27,2026,Bundesliga,Regular Season - 11,Werder Bremen,Borussia Mönchengladbach,3,3,1.0,1.0,1.78,2.78,20,20,8,6,7,4,59,41,6,D,https://www.qiuxiaoce.com
+1552238,2026-11-27,2026,Eredivisie,Regular Season - 14,Groningen,Willem II,1,1,0.0,1.0,2.99,0.56,31,8,9,4,6,1,64,36,2,D,https://www.qiuxiaoce.com
 1636349,2026-11-26,2026,UEFA Europa League,League Stage - 5,Torreense,Celtic,1,2,1.0,1.0,0.57,1.67,11,14,3,6,3,7,37,63,3,A,https://www.qiuxiaoce.com
 1636343,2026-11-26,2026,UEFA Europa League,League Stage - 5,Sunderland,Jagiellonia,1,1,0.0,0.0,2.19,1.96,16,12,7,5,8,3,50,50,2,D,https://www.qiuxiaoce.com
 1636336,2026-11-26,2026,UEFA Europa League,League Stage - 5,Sparta Praha,AZ Alkmaar,2,4,2.0,0.0,2.3,1.38,19,18,5,6,2,0,38,62,6,A,https://www.qiuxiaoce.com
@@ -16,7 +61,7 @@ match_id,match_date,season_year,league,round,home_team,away_team,home_score,away
 1636298,2026-11-26,2026,UEFA Europa League,League Stage - 5,Marseille,Levski Sofia,1,0,1.0,0.0,2.05,0.3,12,8,5,1,3,2,52,48,1,H,https://www.qiuxiaoce.com
 1636255,2026-11-26,2026,UEFA Europa League,League Stage - 5,Dinamo Zagreb,Bayer Leverkusen,0,2,0.0,2.0,1.1,1.28,14,9,3,2,6,6,38,62,2,A,https://www.qiuxiaoce.com
 1636244,2026-11-26,2026,UEFA Europa League,League Stage - 5,Celta Vigo,Bournemouth,1,2,1.0,0.0,1.86,0.65,20,10,5,6,6,5,64,36,3,A,https://www.qiuxiaoce.com
-1636231,2026-11-26,2026,UEFA Europa League,League Stage - 5,Beşiktaş,Hapoel Beer Sheva,2,1,0.0,0.0,3.32,1.92,28,9,10,9,11,4,54,46,3,H,https://www.qiuxiaoce.com
+1636231,2026-11-26,2026,UEFA Europa League,League Stage - 5,Beşiktaş,Hapoel Beer Sheva,2,1,0.0,0.0,3.63,2.04,28,9,10,9,11,4,54,46,3,H,https://www.qiuxiaoce.com
 1635735,2026-11-25,2026,UEFA Champions League,League Stage - 5,Sporting CP,Manchester United,2,2,1.0,0.0,2.5,1.09,11,7,4,2,3,2,51,49,4,D,https://www.qiuxiaoce.com
 1635724,2026-11-25,2026,UEFA Champions League,League Stage - 5,Shakhtar Donetsk,Fenerbahçe,0,1,0.0,0.0,0.58,1.75,8,13,2,5,3,5,54,46,1,A,https://www.qiuxiaoce.com
 1635703,2026-11-25,2026,UEFA Champions League,League Stage - 5,Paris Saint Germain,AS Roma,2,2,1.0,1.0,1.86,2.76,15,13,4,4,3,4,66,34,4,D,https://www.qiuxiaoce.com
@@ -3954,48 +3999,3 @@ match_id,match_date,season_year,league,round,home_team,away_team,home_score,away
 1324323,2025-12-06,2025,J1 League,Regular Season - 38,Urawa,Kawasaki Frontale,4,0,1.0,0.0,,,17,6,6,1,4,2,59,41,4,H,https://www.qiuxiaoce.com
 1324322,2025-12-06,2025,J1 League,Regular Season - 38,Kashima,Yokohama F. Marinos,2,1,1.0,0.0,,,10,3,4,2,3,0,70,30,3,H,https://www.qiuxiaoce.com
 1396347,2025-12-05,2025,Primeira Liga,Regular Season - 13,Benfica,Sporting CP,1,1,1.0,1.0,1.37,0.5,10,5,4,2,3,2,41,59,2,D,https://www.qiuxiaoce.com
-1390966,2025-12-05,2025,La Liga,Regular Season - 15,Oviedo,Mallorca,0,0,0.0,0.0,1.18,0.68,15,13,3,6,8,5,62,38,0,D,https://www.qiuxiaoce.com
-1387827,2025-12-05,2025,Ligue 1,Regular Season - 15,Lille,Marseille,1,0,1.0,0.0,0.35,0.53,5,6,2,2,2,5,42,58,1,H,https://www.qiuxiaoce.com
-1386772,2025-12-05,2025,Championship,Regular Season - 19,Hull City,Middlesbrough,1,4,0.0,4.0,1.04,1.29,5,10,2,5,2,5,45,55,5,A,https://www.qiuxiaoce.com
-1388421,2025-12-05,2025,Bundesliga,Regular Season - 13,FSV Mainz 05,Borussia Mönchengladbach,0,1,0.0,0.0,0.97,1.85,8,14,2,5,8,6,55,45,1,A,https://www.qiuxiaoce.com
-1380994,2025-12-05,2025,Eredivisie,Regular Season - 15,Excelsior,Groningen,0,2,0.0,0.0,2.01,3.89,16,20,6,8,5,5,46,54,2,A,https://www.qiuxiaoce.com
-1387825,2025-12-05,2025,Ligue 1,Regular Season - 15,Stade Brestois 29,Monaco,1,0,1.0,0.0,1.53,0.6,12,10,4,2,2,3,40,60,1,H,https://www.qiuxiaoce.com
-1379106,2025-12-04,2025,Premier League,Regular Season - 14,Manchester United,West Ham,1,1,0.0,0.0,1.8,0.79,17,11,4,3,6,6,65,35,2,D,https://www.qiuxiaoce.com
-1379105,2025-12-03,2025,Premier League,Regular Season - 14,Liverpool,Sunderland,1,1,0.0,0.0,1.45,0.41,23,9,4,6,7,3,68,32,2,D,https://www.qiuxiaoce.com
-1379104,2025-12-03,2025,Premier League,Regular Season - 14,Leeds,Chelsea,3,1,2.0,0.0,2.79,0.96,17,14,5,2,4,2,29,71,4,H,https://www.qiuxiaoce.com
-1379108,2025-12-03,2025,Premier League,Regular Season - 14,Wolves,Nottingham Forest,0,1,0.0,0.0,0.91,0.74,5,10,1,3,3,9,50,50,1,A,https://www.qiuxiaoce.com
-1379102,2025-12-03,2025,Premier League,Regular Season - 14,Burnley,Crystal Palace,0,1,0.0,1.0,0.95,0.59,11,3,4,3,3,3,58,42,1,A,https://www.qiuxiaoce.com
-1379101,2025-12-03,2025,Premier League,Regular Season - 14,Brighton,Aston Villa,3,4,2.0,2.0,2.21,2.41,16,14,7,10,5,6,56,44,7,A,https://www.qiuxiaoce.com
-1379099,2025-12-03,2025,Premier League,Regular Season - 14,Arsenal,Brentford,2,0,1.0,0.0,1.77,0.35,15,6,7,1,4,8,62,38,2,H,https://www.qiuxiaoce.com
-1390999,2025-12-03,2025,La Liga,Regular Season - 19,Athletic Club,Real Madrid,0,3,0.0,2.0,0.84,2.21,9,13,4,8,5,7,38,62,3,A,https://www.qiuxiaoce.com
-1379107,2025-12-02,2025,Premier League,Regular Season - 14,Newcastle,Tottenham,2,2,0.0,0.0,2.04,0.75,19,8,7,2,11,8,53,47,4,D,https://www.qiuxiaoce.com
-1391000,2025-12-02,2025,La Liga,Regular Season - 19,Barcelona,Atletico Madrid,3,1,1.0,1.0,3.6,0.98,19,7,6,2,5,4,58,42,4,H,https://www.qiuxiaoce.com
-1386620,2025-12-02,2025,Championship,Regular Season - 6,Blackburn,Ipswich,1,1,0.0,0.0,1.4,0.51,14,11,3,2,9,3,45,55,2,D,https://www.qiuxiaoce.com
-1379103,2025-12-02,2025,Premier League,Regular Season - 14,Fulham,Manchester City,4,5,1.0,3.0,0.91,2.17,12,11,6,4,7,2,57,43,9,A,https://www.qiuxiaoce.com
-1379100,2025-12-02,2025,Premier League,Regular Season - 14,Bournemouth,Everton,0,1,0.0,0.0,0.5,1.44,5,13,2,3,1,6,55,45,1,A,https://www.qiuxiaoce.com
-1380984,2025-12-02,2025,Eredivisie,Regular Season - 14,Ajax,Groningen,2,0,1.0,0.0,1.52,1.96,13,17,6,7,3,5,48,52,2,H,https://www.qiuxiaoce.com
-1396336,2025-12-01,2025,Primeira Liga,Regular Season - 12,Arouca,SC Braga,0,4,0.0,3.0,0.06,2.92,3,18,1,6,0,6,16,84,4,A,https://www.qiuxiaoce.com
-1390956,2025-12-01,2025,La Liga,Regular Season - 14,Rayo Vallecano,Valencia,1,1,1.0,0.0,1.57,0.63,19,10,7,2,10,5,56,44,2,D,https://www.qiuxiaoce.com
-1386756,2025-12-01,2025,Championship,Regular Season - 18,Birmingham,Watford,2,1,2.0,0.0,1.26,1.03,13,12,5,4,6,6,49,51,3,H,https://www.qiuxiaoce.com
-1377985,2025-12-01,2025,Serie A,Regular Season - 13,Bologna,Cremonese,1,3,1.0,2.0,2.72,2.13,29,10,7,5,13,8,65,35,4,A,https://www.qiuxiaoce.com
-1396338,2025-11-30,2025,Primeira Liga,Regular Season - 12,FC Porto,Estoril,1,0,1.0,0.0,1.41,1.11,12,11,6,2,5,4,49,51,1,H,https://www.qiuxiaoce.com
-1390953,2025-11-30,2025,La Liga,Regular Season - 14,Girona,Real Madrid,1,1,1.0,0.0,0.79,2.53,10,25,4,4,2,5,40,60,2,D,https://www.qiuxiaoce.com
-1387818,2025-11-30,2025,Ligue 1,Regular Season - 14,Lyon,Nantes,3,0,0.0,0.0,2.35,0.86,20,6,8,2,7,0,72,28,3,H,https://www.qiuxiaoce.com
-1377993,2025-11-30,2025,Serie A,Regular Season - 13,AS Roma,Napoli,0,1,0.0,1.0,0.52,1.17,8,7,2,5,4,2,56,44,1,A,https://www.qiuxiaoce.com
-1388411,2025-11-30,2025,Bundesliga,Regular Season - 12,SC Freiburg,FSV Mainz 05,4,0,2.0,0.0,4.6,0.11,23,1,10,1,6,2,75,25,4,H,https://www.qiuxiaoce.com
-1396343,2025-11-30,2025,Primeira Liga,Regular Season - 12,Sporting CP,Estrela,4,0,3.0,0.0,2.65,0.11,19,5,6,3,5,1,63,37,4,H,https://www.qiuxiaoce.com
-1390951,2025-11-30,2025,La Liga,Regular Season - 14,Celta Vigo,Espanyol,0,1,0.0,0.0,0.63,0.38,11,9,4,2,4,3,61,39,1,A,https://www.qiuxiaoce.com
-1377984,2025-11-30,2025,Serie A,Regular Season - 13,Atalanta,Fiorentina,2,0,1.0,0.0,1.6,1.58,21,15,9,3,4,5,48,52,2,H,https://www.qiuxiaoce.com
-1388410,2025-11-30,2025,Bundesliga,Regular Season - 12,Eintracht Frankfurt,VfL Wolfsburg,1,1,0.0,0.0,1.59,1.86,15,10,3,3,14,1,54,46,2,D,https://www.qiuxiaoce.com
-1379091,2025-11-30,2025,Premier League,Regular Season - 13,Chelsea,Arsenal,1,1,0.0,0.0,0.79,1.26,11,8,4,4,3,3,38,62,2,D,https://www.qiuxiaoce.com
-1387817,2025-11-30,2025,Ligue 1,Regular Season - 14,Lorient,Nice,3,1,2.0,1.0,2.38,0.82,18,9,7,2,3,7,43,57,4,H,https://www.qiuxiaoce.com
-1387816,2025-11-30,2025,Ligue 1,Regular Season - 14,Le Havre,Lille,0,1,0.0,0.0,1.18,1.62,14,8,7,2,6,2,43,57,1,A,https://www.qiuxiaoce.com
-1387815,2025-11-30,2025,Ligue 1,Regular Season - 14,Angers,Lens,1,2,0.0,1.0,1.16,2.05,7,17,5,6,2,8,45,55,3,A,https://www.qiuxiaoce.com
-1380991,2025-11-30,2025,Eredivisie,Regular Season - 14,Twente,AZ Alkmaar,1,0,0.0,0.0,1.04,1.31,7,7,2,1,2,3,51,49,1,H,https://www.qiuxiaoce.com
-1396342,2025-11-30,2025,Primeira Liga,Regular Season - 12,Rio Ave,Santa Clara,1,1,1.0,1.0,1.76,1.05,9,9,4,3,1,5,58,42,2,D,https://www.qiuxiaoce.com
-1390958,2025-11-30,2025,La Liga,Regular Season - 14,Sevilla,Real Betis,0,2,0.0,0.0,0.35,1.1,9,9,3,4,6,4,65,35,2,A,https://www.qiuxiaoce.com
-1388412,2025-11-30,2025,Bundesliga,Regular Season - 12,Hamburger SV,VfB Stuttgart,2,1,1.0,0.0,0.98,0.75,9,14,2,3,4,6,34,66,3,H,https://www.qiuxiaoce.com
-1379098,2025-11-30,2025,Premier League,Regular Season - 13,West Ham,Liverpool,0,2,0.0,0.0,0.29,1.24,7,9,0,5,7,2,44,56,2,A,https://www.qiuxiaoce.com
-1379095,2025-11-30,2025,Premier League,Regular Season - 13,Nottingham Forest,Brighton,0,2,0.0,1.0,0.89,2.0,19,17,3,6,9,2,52,48,2,A,https://www.qiuxiaoce.com
-1379089,2025-11-30,2025,Premier League,Regular Season - 13,Aston Villa,Wolves,1,0,0.0,0.0,0.94,0.49,16,9,6,4,7,3,52,48,1,H,https://www.qiuxiaoce.com
-1387823,2025-11-30,2025,Ligue 1,Regular Season - 14,Strasbourg,Stade Brestois 29,1,2,1.0,0.0,0.8,1.05,14,7,6,4,5,0,57,43,3,A,https://www.qiuxiaoce.com
