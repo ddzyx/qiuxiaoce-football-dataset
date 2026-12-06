@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-06 07:26 UTC",
-  "generated_at_cst": "2026-12-06 15:26 CST",
+  "generated_at_utc": "2026-12-06 07:47 UTC",
+  "generated_at_cst": "2026-12-06 15:47 CST",
   "provider": {
     "name": "球小策 (QiuXiaoCe)",
     "url": "https://www.qiuxiaoce.com/",
@@ -17,7 +17,7 @@
   },
   "global_stats": {
     "active_tables": 127,
-    "estimated_total_rows": 30275926,
+    "estimated_total_rows": 30279812,
     "total_fixtures": 95338,
     "finished_fixtures": 90791,
     "min_fixture_date": "2008-06-10",
@@ -35,7 +35,7 @@
   },
   "prediction_benchmark": {
     "all_history": {
-      "total_published": 6695,
+      "total_published": 6714,
       "total_settled": 6209,
       "min_date": "2025-12-03",
       "max_date": "2026-12-06",
