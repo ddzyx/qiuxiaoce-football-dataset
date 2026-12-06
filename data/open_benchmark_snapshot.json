@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-06 07:07 UTC",
-  "generated_at_cst": "2026-12-06 15:07 CST",
+  "generated_at_utc": "2026-12-06 07:26 UTC",
+  "generated_at_cst": "2026-12-06 15:26 CST",
   "provider": {
     "name": "球小策 (QiuXiaoCe)",
     "url": "https://www.qiuxiaoce.com/",
@@ -11,20 +11,23 @@
     "github_dataset_url": "https://github.com/ddzyx/qiuxiaoce-football-dataset",
     "github_aliases_url": "https://github.com/ddzyx/football-team-names-zh",
     "huggingface_url": "https://huggingface.co/datasets/xgmind/premier-league-xg-audit",
-    "kaggle_url": "https://www.kaggle.com/datasets/ddzyx/xgmind-football-xg-benchmark",
+    "kaggle_url": "https://www.kaggle.com/datasets/xgmindresearch/xgmind-football-xg-benchmark",
     "figshare_doi": "10.6084/m9.figshare.33583846",
     "license": "CC BY 4.0"
   },
   "global_stats": {
     "active_tables": 127,
-    "estimated_total_rows": 30271129,
+    "estimated_total_rows": 30275926,
     "total_fixtures": 95338,
     "finished_fixtures": 90791,
     "min_fixture_date": "2008-06-10",
     "max_finished_date": "2026-12-06",
     "leagues_covered": 295,
     "seasons_covered": 21,
-    "xg_finished_fixtures": 26827,
+    "xg_finished_fixtures": 26844,
+    "public_xg_lag_days": 30,
+    "public_xg_exported_matches": 25190,
+    "public_xg_max_date": "2026-11-06",
     "shotmap_fixtures": 3042,
     "team_aliases_distinct": 5141,
     "player_aliases_distinct": 65161,
@@ -388,9 +391,9 @@
       "over25_rate": 0.5015,
       "btts_rate": 0.5185,
       "zero_zero_rate": 0.0704,
-      "xg_matches": 1496,
-      "avg_xg_home": 1.522,
-      "avg_xg_away": 1.156
+      "xg_matches": 1460,
+      "avg_xg_home": 1.516,
+      "avg_xg_away": 1.151
     },
     {
       "league_id": 135,
@@ -407,9 +410,9 @@
       "over25_rate": 0.5112,
       "btts_rate": 0.5372,
       "zero_zero_rate": 0.069,
-      "xg_matches": 2340,
-      "avg_xg_home": 1.411,
-      "avg_xg_away": 1.125
+      "xg_matches": 2266,
+      "avg_xg_home": 1.405,
+      "avg_xg_away": 1.12
     },
     {
       "league_id": 39,
@@ -426,9 +429,9 @@
       "over25_rate": 0.5475,
       "btts_rate": 0.5315,
       "zero_zero_rate": 0.0625,
-      "xg_matches": 1470,
-      "avg_xg_home": 1.633,
-      "avg_xg_away": 1.33
+      "xg_matches": 1424,
+      "avg_xg_home": 1.626,
+      "avg_xg_away": 1.329
     },
     {
       "league_id": 78,
@@ -445,9 +448,9 @@
       "over25_rate": 0.6033,
       "btts_rate": 0.5897,
       "zero_zero_rate": 0.0575,
-      "xg_matches": 1260,
-      "avg_xg_home": 1.722,
-      "avg_xg_away": 1.373
+      "xg_matches": 1207,
+      "avg_xg_home": 1.719,
+      "avg_xg_away": 1.356
     },
     {
       "league_id": 253,
@@ -464,9 +467,9 @@
       "over25_rate": 0.5874,
       "btts_rate": 0.5951,
       "zero_zero_rate": 0.064,
-      "xg_matches": 2082,
-      "avg_xg_home": 1.632,
-      "avg_xg_away": 1.246
+      "xg_matches": 2045,
+      "avg_xg_home": 1.63,
+      "avg_xg_away": 1.245
     },
     {
       "league_id": 88,
@@ -483,9 +486,9 @@
       "over25_rate": 0.6103,
       "btts_rate": 0.5897,
       "zero_zero_rate": 0.0401,
-      "xg_matches": 1038,
-      "avg_xg_home": 1.698,
-      "avg_xg_away": 1.315
+      "xg_matches": 1007,
+      "avg_xg_home": 1.696,
+      "avg_xg_away": 1.313
     },
     {
       "league_id": 61,
@@ -502,9 +505,9 @@
       "over25_rate": 0.5137,
       "btts_rate": 0.5351,
       "zero_zero_rate": 0.0734,
-      "xg_matches": 1222,
-      "avg_xg_home": 1.613,
-      "avg_xg_away": 1.298
+      "xg_matches": 1190,
+      "avg_xg_home": 1.611,
+      "avg_xg_away": 1.296
     },
     {
       "league_id": 40,
@@ -521,9 +524,9 @@
       "over25_rate": 0.4871,
       "btts_rate": 0.5289,
       "zero_zero_rate": 0.0723,
-      "xg_matches": 1198,
-      "avg_xg_home": 1.425,
-      "avg_xg_away": 1.158
+      "xg_matches": 1140,
+      "avg_xg_home": 1.412,
+      "avg_xg_away": 1.149
     },
     {
       "league_id": 94,
@@ -540,9 +543,9 @@
       "over25_rate": 0.5103,
       "btts_rate": 0.4917,
       "zero_zero_rate": 0.0633,
-      "xg_matches": 1019,
+      "xg_matches": 1000,
       "avg_xg_home": 1.388,
-      "avg_xg_away": 1.143
+      "avg_xg_away": 1.141
     },
     {
       "league_id": 98,
@@ -559,9 +562,9 @@
       "over25_rate": 0.5004,
       "btts_rate": 0.5337,
       "zero_zero_rate": 0.0687,
-      "xg_matches": 1129,
-      "avg_xg_home": 1.445,
-      "avg_xg_away": 1.255
+      "xg_matches": 1085,
+      "avg_xg_home": 1.447,
+      "avg_xg_away": 1.263
     },
     {
       "league_id": 62,
@@ -578,9 +581,9 @@
       "over25_rate": 0.4459,
       "btts_rate": 0.4903,
       "zero_zero_rate": 0.0937,
-      "xg_matches": 86,
-      "avg_xg_home": 1.461,
-      "avg_xg_away": 1.303
+      "xg_matches": 66,
+      "avg_xg_home": 1.47,
+      "avg_xg_away": 1.324
     },
     {
       "league_id": 79,
@@ -597,9 +600,9 @@
       "over25_rate": 0.5754,
       "btts_rate": 0.5754,
       "zero_zero_rate": 0.0616,
-      "xg_matches": 338,
-      "avg_xg_home": 1.678,
-      "avg_xg_away": 1.334
+      "xg_matches": 307,
+      "avg_xg_home": 1.663,
+      "avg_xg_away": 1.331
     },
     {
       "league_id": 188,
@@ -616,8 +619,8 @@
       "over25_rate": 0.5885,
       "btts_rate": 0.5984,
       "zero_zero_rate": 0.0516,
-      "xg_matches": 174,
-      "avg_xg_home": 1.6,
+      "xg_matches": 160,
+      "avg_xg_home": 1.589,
       "avg_xg_away": 1.391
     },
     {
@@ -635,9 +638,9 @@
       "over25_rate": 0.5397,
       "btts_rate": 0.506,
       "zero_zero_rate": 0.0639,
-      "xg_matches": 522,
-      "avg_xg_home": 1.576,
-      "avg_xg_away": 1.163
+      "xg_matches": 504,
+      "avg_xg_home": 1.568,
+      "avg_xg_away": 1.155
     },
     {
       "league_id": 71,
@@ -654,9 +657,9 @@
       "over25_rate": 0.4428,
       "btts_rate": 0.4956,
       "zero_zero_rate": 0.0695,
-      "xg_matches": 2340,
-      "avg_xg_home": 1.411,
-      "avg_xg_away": 1.125
+      "xg_matches": 2266,
+      "avg_xg_home": 1.405,
+      "avg_xg_away": 1.12
     },
     {
       "league_id": 144,
@@ -673,9 +676,9 @@
       "over25_rate": 0.5545,
       "btts_rate": 0.5569,
       "zero_zero_rate": 0.0633,
-      "xg_matches": 1037,
-      "avg_xg_home": 1.595,
-      "avg_xg_away": 1.316
+      "xg_matches": 1011,
+      "avg_xg_home": 1.593,
+      "avg_xg_away": 1.315
     },
     {
       "league_id": 128,
@@ -692,9 +695,9 @@
       "over25_rate": 0.3763,
       "btts_rate": 0.4454,
       "zero_zero_rate": 0.1234,
-      "xg_matches": 616,
-      "avg_xg_home": 1.235,
-      "avg_xg_away": 0.995
+      "xg_matches": 595,
+      "avg_xg_home": 1.229,
+      "avg_xg_away": 0.982
     },
     {
       "league_id": 89,
@@ -711,9 +714,9 @@
       "over25_rate": 0.6118,
       "btts_rate": 0.6046,
       "zero_zero_rate": 0.0476,
-      "xg_matches": 305,
-      "avg_xg_home": 1.738,
-      "avg_xg_away": 1.469
+      "xg_matches": 273,
+      "avg_xg_home": 1.711,
+      "avg_xg_away": 1.468
     },
     {
       "league_id": 292,
@@ -730,8 +733,8 @@
       "over25_rate": 0.4831,
       "btts_rate": 0.5466,
       "zero_zero_rate": 0.0878,
-      "xg_matches": 177,
-      "avg_xg_home": 1.479,
+      "xg_matches": 162,
+      "avg_xg_home": 1.45,
       "avg_xg_away": 1.385
     },
     {
@@ -749,9 +752,9 @@
       "over25_rate": 0.5098,
       "btts_rate": 0.5558,
       "zero_zero_rate": 0.0687,
-      "xg_matches": 356,
-      "avg_xg_home": 1.496,
-      "avg_xg_away": 1.274
+      "xg_matches": 326,
+      "avg_xg_home": 1.509,
+      "avg_xg_away": 1.261
     },
     {
       "league_id": 179,
@@ -768,9 +771,9 @@
       "over25_rate": 0.5368,
       "btts_rate": 0.5092,
       "zero_zero_rate": 0.0632,
-      "xg_matches": 251,
-      "avg_xg_home": 1.591,
-      "avg_xg_away": 1.325
+      "xg_matches": 220,
+      "avg_xg_home": 1.572,
+      "avg_xg_away": 1.264
     },
     {
       "league_id": 41,
@@ -787,9 +790,9 @@
       "over25_rate": 0.487,
       "btts_rate": 0.5218,
       "zero_zero_rate": 0.0822,
-      "xg_matches": 396,
-      "avg_xg_home": 1.575,
-      "avg_xg_away": 1.416
+      "xg_matches": 350,
+      "avg_xg_home": 1.582,
+      "avg_xg_away": 1.434
     },
     {
       "league_id": 3,
@@ -806,9 +809,9 @@
       "over25_rate": 0.569,
       "btts_rate": 0.5186,
       "zero_zero_rate": 0.0543,
-      "xg_matches": 622,
-      "avg_xg_home": 1.667,
-      "avg_xg_away": 1.275
+      "xg_matches": 604,
+      "avg_xg_home": 1.648,
+      "avg_xg_away": 1.274
     },
     {
       "league_id": 42,
@@ -825,9 +828,9 @@
       "over25_rate": 0.4964,
       "btts_rate": 0.5426,
       "zero_zero_rate": 0.0685,
-      "xg_matches": 443,
-      "avg_xg_home": 1.557,
-      "avg_xg_away": 1.241
+      "xg_matches": 394,
+      "avg_xg_home": 1.558,
+      "avg_xg_away": 1.255
     },
     {
       "league_id": 244,
@@ -844,9 +847,9 @@
       "over25_rate": 0.479,
       "btts_rate": 0.5024,
       "zero_zero_rate": 0.0793,
-      "xg_matches": 72,
-      "avg_xg_home": 1.728,
-      "avg_xg_away": 1.346
+      "xg_matches": 69,
+      "avg_xg_home": 1.711,
+      "avg_xg_away": 1.374
     },
     {
       "league_id": 2,
@@ -863,9 +866,9 @@
       "over25_rate": 0.5895,
       "btts_rate": 0.5323,
       "zero_zero_rate": 0.054,
-      "xg_matches": 607,
-      "avg_xg_home": 1.83,
-      "avg_xg_away": 1.367
+      "xg_matches": 589,
+      "avg_xg_home": 1.837,
+      "avg_xg_away": 1.37
     },
     {
       "league_id": 293,
@@ -920,9 +923,9 @@
       "over25_rate": 0.5357,
       "btts_rate": 0.515,
       "zero_zero_rate": 0.061,
-      "xg_matches": 297,
-      "avg_xg_home": 1.578,
-      "avg_xg_away": 1.396
+      "xg_matches": 271,
+      "avg_xg_home": 1.584,
+      "avg_xg_away": 1.398
     },
     {
       "league_id": 307,
@@ -939,9 +942,9 @@
       "over25_rate": 0.5627,
       "btts_rate": 0.5941,
       "zero_zero_rate": 0.0547,
-      "xg_matches": 301,
-      "avg_xg_home": 1.668,
-      "avg_xg_away": 1.456
+      "xg_matches": 263,
+      "avg_xg_home": 1.677,
+      "avg_xg_away": 1.454
     }
   ]
 }
