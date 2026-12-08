@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-07 20:30 UTC",
-  "generated_at_cst": "2026-12-08 04:30 CST",
+  "generated_at_utc": "2026-12-08 20:30 UTC",
+  "generated_at_cst": "2026-12-09 04:30 CST",
   "provider": {
     "name": "球小策 (QiuXiaoCe)",
     "url": "https://www.qiuxiaoce.com/",
@@ -17,54 +17,54 @@
   },
   "global_stats": {
     "active_tables": 127,
-    "estimated_total_rows": 30359778,
-    "total_fixtures": 95387,
-    "finished_fixtures": 91083,
+    "estimated_total_rows": 30472827,
+    "total_fixtures": 95413,
+    "finished_fixtures": 91160,
     "min_fixture_date": "2008-06-10",
-    "max_finished_date": "2026-12-07",
-    "leagues_covered": 296,
+    "max_finished_date": "2026-12-08",
+    "leagues_covered": 299,
     "seasons_covered": 21,
-    "xg_finished_fixtures": 26977,
+    "xg_finished_fixtures": 27003,
     "public_xg_lag_days": 30,
-    "public_xg_exported_matches": 25338,
-    "public_xg_max_date": "2026-11-07",
-    "shotmap_fixtures": 3159,
+    "public_xg_exported_matches": 25485,
+    "public_xg_max_date": "2026-11-08",
+    "shotmap_fixtures": 3170,
     "team_aliases_distinct": 5141,
     "player_aliases_distinct": 65161,
-    "empirical_leagues_count": 103
+    "empirical_leagues_count": 106
   },
   "prediction_benchmark": {
     "all_history": {
-      "total_published": 6788,
-      "total_settled": 6297,
+      "total_published": 6817,
+      "total_settled": 6312,
       "min_date": "2025-12-03",
-      "max_date": "2026-12-08",
-      "hit_direction": 3928,
-      "direction_accuracy_pct": 62.38,
-      "hit_goals": 2788,
-      "goals_accuracy_pct": 44.28,
-      "hit_htft": 2821,
-      "htft_accuracy_pct": 44.8,
-      "hit_score": 1321,
-      "score_accuracy_pct": 20.98,
-      "hit_any": 5020,
-      "any_accuracy_pct": 79.72
+      "max_date": "2026-12-09",
+      "hit_direction": 3939,
+      "direction_accuracy_pct": 62.4,
+      "hit_goals": 2794,
+      "goals_accuracy_pct": 44.26,
+      "hit_htft": 2830,
+      "htft_accuracy_pct": 44.84,
+      "hit_score": 1323,
+      "score_accuracy_pct": 20.96,
+      "hit_any": 5034,
+      "any_accuracy_pct": 79.75
     },
     "v2_standard": {
-      "total_published": 4919,
-      "total_settled": 4919,
+      "total_published": 4934,
+      "total_settled": 4934,
       "min_date": "2026-03-09",
-      "max_date": "2026-12-08",
-      "hit_direction": 3061,
-      "direction_accuracy_pct": 62.23,
-      "hit_goals": 2178,
-      "goals_accuracy_pct": 44.28,
-      "hit_htft": 2191,
-      "htft_accuracy_pct": 44.54,
-      "hit_score": 1030,
-      "score_accuracy_pct": 20.94,
-      "hit_any": 3903,
-      "any_accuracy_pct": 79.35
+      "max_date": "2026-12-09",
+      "hit_direction": 3072,
+      "direction_accuracy_pct": 62.26,
+      "hit_goals": 2184,
+      "goals_accuracy_pct": 44.26,
+      "hit_htft": 2200,
+      "htft_accuracy_pct": 44.59,
+      "hit_score": 1032,
+      "score_accuracy_pct": 20.92,
+      "hit_any": 3917,
+      "any_accuracy_pct": 79.39
     },
     "monthly_trend": [
       {
@@ -165,27 +165,27 @@
       },
       {
         "month": "2026-12",
-        "settled": 316,
-        "hit_direction": 222,
-        "direction_accuracy_pct": 70.25,
-        "hit_goals": 143,
-        "hit_score": 72
+        "settled": 331,
+        "hit_direction": 233,
+        "direction_accuracy_pct": 70.39,
+        "hit_goals": 149,
+        "hit_score": 74
       }
     ],
     "league_breakdown": [
       {
         "league": "意甲",
-        "settled": 339,
-        "hit_direction": 203,
-        "direction_accuracy_pct": 59.88,
+        "settled": 340,
+        "hit_direction": 204,
+        "direction_accuracy_pct": 60.0,
         "hit_goals": 151,
         "hit_score": 77
       },
       {
         "league": "西甲",
-        "settled": 333,
-        "hit_direction": 218,
-        "direction_accuracy_pct": 65.47,
+        "settled": 334,
+        "hit_direction": 219,
+        "direction_accuracy_pct": 65.57,
         "hit_goals": 152,
         "hit_score": 85
       },
@@ -223,11 +223,11 @@
       },
       {
         "league": "欧冠",
-        "settled": 192,
-        "hit_direction": 134,
-        "direction_accuracy_pct": 69.79,
-        "hit_goals": 89,
-        "hit_score": 43
+        "settled": 194,
+        "hit_direction": 136,
+        "direction_accuracy_pct": 70.1,
+        "hit_goals": 90,
+        "hit_score": 44
       },
       {
         "league": "法甲",
@@ -271,9 +271,9 @@
       },
       {
         "league": "葡超",
-        "settled": 150,
-        "hit_direction": 98,
-        "direction_accuracy_pct": 65.33,
+        "settled": 151,
+        "hit_direction": 99,
+        "direction_accuracy_pct": 65.56,
         "hit_goals": 67,
         "hit_score": 36
       },
@@ -311,10 +311,10 @@
       },
       {
         "league": "荷乙",
-        "settled": 126,
+        "settled": 130,
         "hit_direction": 71,
-        "direction_accuracy_pct": 56.35,
-        "hit_goals": 55,
+        "direction_accuracy_pct": 54.62,
+        "hit_goals": 58,
         "hit_score": 19
       },
       {
@@ -343,9 +343,9 @@
       },
       {
         "league": "法乙",
-        "settled": 113,
-        "hit_direction": 68,
-        "direction_accuracy_pct": 60.18,
+        "settled": 114,
+        "hit_direction": 69,
+        "direction_accuracy_pct": 60.53,
         "hit_goals": 42,
         "hit_score": 23
       },
@@ -381,18 +381,18 @@
       "league_name": "La Liga",
       "league_name_zh": "西甲",
       "country": "Spain",
-      "matches_total": 4453,
+      "matches_total": 4454,
       "min_date": "2010-08-28",
-      "max_date": "2026-12-06",
-      "avg_goals": 2.701,
-      "home_win_rate": 0.4707,
-      "draw_rate": 0.2464,
-      "away_win_rate": 0.283,
-      "over25_rate": 0.5015,
-      "btts_rate": 0.5185,
+      "max_date": "2026-12-07",
+      "avg_goals": 2.702,
+      "home_win_rate": 0.4708,
+      "draw_rate": 0.2463,
+      "away_win_rate": 0.2829,
+      "over25_rate": 0.5016,
+      "btts_rate": 0.5186,
       "zero_zero_rate": 0.0703,
-      "xg_matches": 1464,
-      "avg_xg_home": 1.514,
+      "xg_matches": 1469,
+      "avg_xg_home": 1.516,
       "avg_xg_away": 1.153
     },
     {
@@ -400,18 +400,18 @@
       "league_name": "Serie A",
       "league_name_zh": "意甲",
       "country": "Italy",
-      "matches_total": 4283,
+      "matches_total": 4284,
       "min_date": "2010-08-28",
       "max_date": "2026-12-07",
       "avg_goals": 2.724,
-      "home_win_rate": 0.4263,
-      "draw_rate": 0.2622,
-      "away_win_rate": 0.3115,
-      "over25_rate": 0.5116,
-      "btts_rate": 0.5372,
+      "home_win_rate": 0.4265,
+      "draw_rate": 0.2621,
+      "away_win_rate": 0.3114,
+      "over25_rate": 0.5117,
+      "btts_rate": 0.5373,
       "zero_zero_rate": 0.0689,
-      "xg_matches": 2270,
-      "avg_xg_home": 1.405,
+      "xg_matches": 2275,
+      "avg_xg_home": 1.406,
       "avg_xg_away": 1.121
     },
     {
@@ -429,9 +429,9 @@
       "over25_rate": 0.5473,
       "btts_rate": 0.5316,
       "zero_zero_rate": 0.0625,
-      "xg_matches": 1428,
-      "avg_xg_home": 1.625,
-      "avg_xg_away": 1.328
+      "xg_matches": 1433,
+      "avg_xg_home": 1.628,
+      "avg_xg_away": 1.33
     },
     {
       "league_id": 78,
@@ -448,9 +448,9 @@
       "over25_rate": 0.6033,
       "btts_rate": 0.5896,
       "zero_zero_rate": 0.0575,
-      "xg_matches": 1214,
-      "avg_xg_home": 1.717,
-      "avg_xg_away": 1.359
+      "xg_matches": 1220,
+      "avg_xg_home": 1.716,
+      "avg_xg_away": 1.358
     },
     {
       "league_id": 253,
@@ -467,9 +467,9 @@
       "over25_rate": 0.5875,
       "btts_rate": 0.5951,
       "zero_zero_rate": 0.0639,
-      "xg_matches": 2053,
+      "xg_matches": 2060,
       "avg_xg_home": 1.631,
-      "avg_xg_away": 1.246
+      "avg_xg_away": 1.245
     },
     {
       "league_id": 88,
@@ -486,9 +486,9 @@
       "over25_rate": 0.6107,
       "btts_rate": 0.5897,
       "zero_zero_rate": 0.04,
-      "xg_matches": 1010,
-      "avg_xg_home": 1.695,
-      "avg_xg_away": 1.313
+      "xg_matches": 1015,
+      "avg_xg_home": 1.698,
+      "avg_xg_away": 1.315
     },
     {
       "league_id": 61,
@@ -505,8 +505,8 @@
       "over25_rate": 0.5139,
       "btts_rate": 0.5352,
       "zero_zero_rate": 0.0733,
-      "xg_matches": 1192,
-      "avg_xg_home": 1.611,
+      "xg_matches": 1198,
+      "avg_xg_home": 1.61,
       "avg_xg_away": 1.295
     },
     {
@@ -533,19 +533,19 @@
       "league_name": "Primeira Liga",
       "league_name_zh": "葡超",
       "country": "Portugal",
-      "matches_total": 2530,
+      "matches_total": 2531,
       "min_date": "2010-08-22",
-      "max_date": "2026-12-06",
-      "avg_goals": 2.652,
-      "home_win_rate": 0.4423,
+      "max_date": "2026-12-07",
+      "avg_goals": 2.653,
+      "home_win_rate": 0.4425,
       "draw_rate": 0.2292,
-      "away_win_rate": 0.3285,
-      "over25_rate": 0.5103,
-      "btts_rate": 0.4917,
+      "away_win_rate": 0.3283,
+      "over25_rate": 0.5105,
+      "btts_rate": 0.4919,
       "zero_zero_rate": 0.0636,
-      "xg_matches": 1002,
-      "avg_xg_home": 1.388,
-      "avg_xg_away": 1.141
+      "xg_matches": 1006,
+      "avg_xg_home": 1.385,
+      "avg_xg_away": 1.142
     },
     {
       "league_id": 98,
@@ -562,8 +562,8 @@
       "over25_rate": 0.4998,
       "btts_rate": 0.5335,
       "zero_zero_rate": 0.0691,
-      "xg_matches": 1091,
-      "avg_xg_home": 1.444,
+      "xg_matches": 1095,
+      "avg_xg_home": 1.445,
       "avg_xg_away": 1.26
     },
     {
@@ -571,16 +571,16 @@
       "league_name": "Ligue 2",
       "league_name_zh": "法乙",
       "country": "France",
-      "matches_total": 2274,
+      "matches_total": 2275,
       "min_date": "2010-08-06",
-      "max_date": "2026-12-05",
-      "avg_goals": 2.453,
-      "home_win_rate": 0.4323,
-      "draw_rate": 0.2902,
-      "away_win_rate": 0.2775,
-      "over25_rate": 0.4459,
-      "btts_rate": 0.4903,
-      "zero_zero_rate": 0.0937,
+      "max_date": "2026-12-07",
+      "avg_goals": 2.452,
+      "home_win_rate": 0.4321,
+      "draw_rate": 0.2901,
+      "away_win_rate": 0.2778,
+      "over25_rate": 0.4457,
+      "btts_rate": 0.4901,
+      "zero_zero_rate": 0.0936,
       "xg_matches": 69,
       "avg_xg_home": 1.475,
       "avg_xg_away": 1.303
@@ -600,9 +600,9 @@
       "over25_rate": 0.5755,
       "btts_rate": 0.5751,
       "zero_zero_rate": 0.0615,
-      "xg_matches": 311,
-      "avg_xg_home": 1.66,
-      "avg_xg_away": 1.331
+      "xg_matches": 314,
+      "avg_xg_home": 1.667,
+      "avg_xg_away": 1.332
     },
     {
       "league_id": 188,
@@ -619,9 +619,9 @@
       "over25_rate": 0.5887,
       "btts_rate": 0.5986,
       "zero_zero_rate": 0.0515,
-      "xg_matches": 163,
-      "avg_xg_home": 1.58,
-      "avg_xg_away": 1.407
+      "xg_matches": 165,
+      "avg_xg_home": 1.583,
+      "avg_xg_away": 1.406
     },
     {
       "league_id": 848,
@@ -657,8 +657,8 @@
       "over25_rate": 0.4428,
       "btts_rate": 0.4956,
       "zero_zero_rate": 0.0695,
-      "xg_matches": 2270,
-      "avg_xg_home": 1.405,
+      "xg_matches": 2275,
+      "avg_xg_home": 1.406,
       "avg_xg_away": 1.121
     },
     {
@@ -676,9 +676,9 @@
       "over25_rate": 0.5545,
       "btts_rate": 0.5569,
       "zero_zero_rate": 0.0633,
-      "xg_matches": 1015,
+      "xg_matches": 1019,
       "avg_xg_home": 1.596,
-      "avg_xg_away": 1.317
+      "avg_xg_away": 1.314
     },
     {
       "league_id": 128,
@@ -695,28 +695,28 @@
       "over25_rate": 0.3764,
       "btts_rate": 0.4454,
       "zero_zero_rate": 0.1233,
-      "xg_matches": 602,
-      "avg_xg_home": 1.227,
-      "avg_xg_away": 0.979
+      "xg_matches": 604,
+      "avg_xg_home": 1.226,
+      "avg_xg_away": 0.98
     },
     {
       "league_id": 89,
       "league_name": "Eerste Divisie",
       "league_name_zh": "荷乙",
       "country": "Netherlands",
-      "matches_total": 1663,
+      "matches_total": 1668,
       "min_date": "2016-08-05",
-      "max_date": "2026-12-06",
+      "max_date": "2026-12-08",
       "avg_goals": 3.165,
-      "home_win_rate": 0.46,
-      "draw_rate": 0.2195,
-      "away_win_rate": 0.3205,
-      "over25_rate": 0.6115,
+      "home_win_rate": 0.461,
+      "draw_rate": 0.2188,
+      "away_win_rate": 0.3201,
+      "over25_rate": 0.6121,
       "btts_rate": 0.6037,
-      "zero_zero_rate": 0.0475,
-      "xg_matches": 274,
-      "avg_xg_home": 1.713,
-      "avg_xg_away": 1.466
+      "zero_zero_rate": 0.0474,
+      "xg_matches": 275,
+      "avg_xg_home": 1.711,
+      "avg_xg_away": 1.471
     },
     {
       "league_id": 292,
@@ -733,9 +733,9 @@
       "over25_rate": 0.4831,
       "btts_rate": 0.5466,
       "zero_zero_rate": 0.0878,
-      "xg_matches": 164,
-      "avg_xg_home": 1.448,
-      "avg_xg_away": 1.387
+      "xg_matches": 168,
+      "avg_xg_home": 1.458,
+      "avg_xg_away": 1.389
     },
     {
       "league_id": 262,
@@ -752,28 +752,28 @@
       "over25_rate": 0.5095,
       "btts_rate": 0.5561,
       "zero_zero_rate": 0.0687,
-      "xg_matches": 330,
+      "xg_matches": 333,
       "avg_xg_home": 1.506,
-      "avg_xg_away": 1.263
+      "avg_xg_away": 1.265
     },
     {
       "league_id": 179,
       "league_name": "Premiership",
       "league_name_zh": "苏超",
       "country": "Scotland",
-      "matches_total": 1520,
+      "matches_total": 1521,
       "min_date": "2010-08-14",
-      "max_date": "2026-12-05",
+      "max_date": "2026-12-07",
       "avg_goals": 2.772,
-      "home_win_rate": 0.4349,
-      "draw_rate": 0.2395,
-      "away_win_rate": 0.3257,
-      "over25_rate": 0.5368,
-      "btts_rate": 0.5092,
-      "zero_zero_rate": 0.0632,
-      "xg_matches": 224,
-      "avg_xg_home": 1.569,
-      "avg_xg_away": 1.278
+      "home_win_rate": 0.4346,
+      "draw_rate": 0.2393,
+      "away_win_rate": 0.3261,
+      "over25_rate": 0.5371,
+      "btts_rate": 0.5095,
+      "zero_zero_rate": 0.0631,
+      "xg_matches": 226,
+      "avg_xg_home": 1.574,
+      "avg_xg_away": 1.285
     },
     {
       "league_id": 41,
@@ -847,25 +847,25 @@
       "over25_rate": 0.479,
       "btts_rate": 0.5024,
       "zero_zero_rate": 0.0793,
-      "xg_matches": 69,
-      "avg_xg_home": 1.711,
-      "avg_xg_away": 1.374
+      "xg_matches": 72,
+      "avg_xg_home": 1.728,
+      "avg_xg_away": 1.346
     },
     {
       "league_id": 2,
       "league_name": "UEFA Champions League",
       "league_name_zh": "欧冠",
       "country": "World",
-      "matches_total": 1223,
+      "matches_total": 1225,
       "min_date": "2012-02-21",
-      "max_date": "2026-11-25",
-      "avg_goals": 3.09,
-      "home_win_rate": 0.4898,
-      "draw_rate": 0.1872,
-      "away_win_rate": 0.323,
-      "over25_rate": 0.5895,
-      "btts_rate": 0.5323,
-      "zero_zero_rate": 0.054,
+      "max_date": "2026-12-08",
+      "avg_goals": 3.094,
+      "home_win_rate": 0.4906,
+      "draw_rate": 0.1869,
+      "away_win_rate": 0.3224,
+      "over25_rate": 0.5902,
+      "btts_rate": 0.5331,
+      "zero_zero_rate": 0.0539,
       "xg_matches": 589,
       "avg_xg_home": 1.837,
       "avg_xg_away": 1.37
@@ -923,9 +923,9 @@
       "over25_rate": 0.5361,
       "btts_rate": 0.5155,
       "zero_zero_rate": 0.061,
-      "xg_matches": 273,
-      "avg_xg_home": 1.581,
-      "avg_xg_away": 1.406
+      "xg_matches": 278,
+      "avg_xg_home": 1.582,
+      "avg_xg_away": 1.407
     },
     {
       "league_id": 307,
@@ -942,9 +942,9 @@
       "over25_rate": 0.5622,
       "btts_rate": 0.5944,
       "zero_zero_rate": 0.0546,
-      "xg_matches": 265,
-      "avg_xg_home": 1.673,
-      "avg_xg_away": 1.451
+      "xg_matches": 267,
+      "avg_xg_home": 1.67,
+      "avg_xg_away": 1.449
     }
   ]
 }
