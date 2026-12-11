@@ -1,4 +1,7 @@
 match_id,match_date,season_year,league,round,home_team,away_team,home_score,away_score,half_home_score,half_away_score,xg_home,xg_away,shots_total_home,shots_total_away,shots_on_target_home,shots_on_target_away,corners_home,corners_away,possession_home,possession_away,total_goals,result,data_provider
+QXC-6750e4280e,2026-11-11,2026,Serie B,Regular Season - 38,Londrina,Nautico Recife,2,1,0,0,1.51,0.73,12,10,3,1,3,3,54,46,3,H,https://www.qiuxiaoce.com
+QXC-b15fdf4e20,2026-11-11,2026,EFL Trophy,Group North - 7,Barnsley,Oldham,5,2,3,0,2.56,2.14,21,9,11,3,5,4,63,37,7,H,https://www.qiuxiaoce.com
+QXC-32514c3888,2026-11-11,2026,EFL Trophy,Group North - 1,Sheffield Wednesday,Accrington ST,0,4,0,2,0.65,2.64,7,19,3,8,1,2,38,62,4,A,https://www.qiuxiaoce.com
 QXC-0b513f0971,2026-11-10,2026,Copa del Rey,Round of 128,Tavernes,Valencia,0,6,0,4,0.08,4.64,,,,,,,,,6,A,https://www.qiuxiaoce.com
 QXC-8cf8a6649b,2026-11-10,2026,EFL Trophy,Group South - 8,Crawley Town,Brentford U21,1,2,0,1,2.06,2.8,15,14,5,4,10,5,48,52,3,A,https://www.qiuxiaoce.com
 QXC-542745ae76,2026-11-10,2026,EFL Trophy,Group South - 8,Bromley,Milton Keynes Dons,1,2,1,1,1.42,1.61,18,12,4,4,10,6,57,43,3,A,https://www.qiuxiaoce.com
@@ -49,6 +52,7 @@ QXC-27306b8761,2026-11-08,2026,Serie B,Regular Season - 37,Athletic Club,Atletic
 QXC-a0c16e3a78,2026-11-08,2026,Serie B,Regular Season - 11,Vicenza Virtus,Cremonese,1,4,1,1,1.11,2.75,10,16,5,6,4,3,54,46,5,A,https://www.qiuxiaoce.com
 QXC-b8d00a5b3d,2026-11-08,2026,Bundesliga,Regular Season - 9,1899 Hoffenheim,FC Schalke 04,2,1,2,0,1.94,2.61,15,23,7,6,6,4,49,51,3,H,https://www.qiuxiaoce.com
 QXC-c24f91db5c,2026-11-08,2026,Ligat Ha'al,,Hapoel Beer Sheva,Hapoel Tel Aviv,0,1,0,0,1.54,2.16,10,12,2,2,4,6,49,51,1,A,https://www.qiuxiaoce.com
+QXC-316a86cef1,2026-11-08,2026,Challenger Pro League,Regular Season - 10,Lokeren-Temse,Dender,2,2,0,1,2.6,1.13,21,9,5,4,10,4,62,38,4,D,https://www.qiuxiaoce.com
 QXC-0280b38403,2026-11-08,2026,Jupiler Pro League,Regular Season - 11,St. Truiden,Zulte Waregem,4,1,2,1,2.05,1.24,16,11,9,2,5,4,68,32,5,H,https://www.qiuxiaoce.com
 QXC-581d5a9e13,2026-11-08,2026,Eliteserien,Regular Season - 26,Fredrikstad,Brann,2,2,0,0,2.26,0.9,20,11,7,7,3,9,46,54,4,D,https://www.qiuxiaoce.com
 QXC-4d87a3b863,2026-11-08,2026,Süper Lig,Regular Season - 11,Beşiktaş,Gençlerbirliği S.K.,3,0,2,0,4.09,0.18,20,3,10,1,4,1,69,31,3,H,https://www.qiuxiaoce.com
@@ -265,7 +269,7 @@ QXC-fdcf8250d4,2026-11-07,2026,Championship,Regular Season - 15,Cardiff,Burnley,
 QXC-f2c712744b,2026-11-07,2026,Championship,Regular Season - 15,Blackburn,West Ham,2,1,0,0,1.01,1.35,5,20,3,5,4,9,36,64,3,H,https://www.qiuxiaoce.com
 QXC-0e28f8f161,2026-11-07,2026,Championship,Regular Season - 15,Birmingham,Swansea,2,1,1,0,3.12,1.1,21,8,8,3,8,5,59,41,3,H,https://www.qiuxiaoce.com
 QXC-37ff884ea5,2026-11-07,2026,Challenger Pro League,Regular Season - 10,Francs Borains,Seraing United,1,0,0,0,0.63,2.77,7,21,1,4,1,8,29,71,1,H,https://www.qiuxiaoce.com
-QXC-3cd44fe56c,2026-11-07,2026,Challenger Pro League,Regular Season - 10,RSC Anderlecht II,Club Brugge II,4,0,1,0,2.86,0.99,18,7,11,1,3,5,33,67,4,H,https://www.qiuxiaoce.com
+QXC-3cd44fe56c,2026-11-07,2026,Challenger Pro League,Regular Season - 10,RSC Anderlecht II,Club Brugge II,4,0,1,0,2.82,0.97,18,7,11,1,3,5,33,67,4,H,https://www.qiuxiaoce.com
 QXC-f64f91f5ec,2026-11-07,2026,Jupiler Pro League,Regular Season - 11,KVC Westerlo,Charleroi,1,5,0,0,1.49,2.93,10,21,3,10,1,5,54,46,6,A,https://www.qiuxiaoce.com
 QXC-52dc6b8e60,2026-11-07,2026,Premier League,Regular Season - 10,Fulham,Newcastle,1,1,0,0,0.7,1.09,11,9,5,5,3,3,58,42,2,D,https://www.qiuxiaoce.com
 QXC-0747f2f7ce,2026-11-07,2026,Premier League,Regular Season - 10,Arsenal,Hull City,1,0,0,0,1.12,0.36,21,7,10,2,7,4,67,33,1,H,https://www.qiuxiaoce.com
@@ -527,6 +531,7 @@ QXC-1a66789159,2026-11-02,2026,Segunda División,Regular Season - 12,Oviedo,Las 
 QXC-cd65bbd15b,2026-11-02,2026,AFC Champions League Elite,League Phase - 4,Pakhtakor,Al-Nassr,2,6,1,3,1.78,2.33,16,14,5,8,7,5,50,50,8,A,https://www.qiuxiaoce.com
 QXC-5f59f24d23,2026-11-02,2026,Segunda División,Regular Season - 12,Tenerife,FC Andorra,2,2,2,0,1.38,1.88,5,11,2,4,0,3,26,74,4,D,https://www.qiuxiaoce.com
 QXC-73d4897d7b,2026-11-02,2026,Thai League 1,,Chonburi FC,BG Pathum United,1,0,0,0,1.2,0.47,16,7,3,1,5,3,36,64,1,H,https://www.qiuxiaoce.com
+QXC-1bc3b4c221,2026-11-02,2026,Premier League,,Zorya Luhansk,Epitsentr Dunayivtsi,1,0,0,0,2.18,0.59,22,11,7,4,9,6,52,48,1,H,https://www.qiuxiaoce.com
 QXC-18d8f1075f,2026-11-02,2026,Major League Soccer,Regular Season - 33,Portland Timbers,Houston Dynamo,3,1,1,0,3.81,0.46,18,8,6,1,6,6,46,54,4,H,https://www.qiuxiaoce.com
 QXC-c6264f18c9,2026-11-02,2026,Major League Soccer,Regular Season - 33,Los Angeles FC,Minnesota United FC,1,3,0,2,0.85,0.68,22,6,7,3,8,1,60,40,4,A,https://www.qiuxiaoce.com
 QXC-d129e23b35,2026-11-02,2026,Liga MX,Apertura - 15,Cruz Azul,Leon,2,1,0,0,1.56,2.2,15,16,5,4,4,6,48,52,3,H,https://www.qiuxiaoce.com
@@ -554,7 +559,7 @@ QXC-dbbf9c9bdb,2026-11-01,2026,Serie B,Regular Season - 36,Londrina,America Mine
 QXC-cb9f8dd31d,2026-11-01,2026,Liga Pro,,Independiente del Valle,LDU de Quito,2,0,0,0,1.02,0.61,18,13,7,1,4,2,53,47,2,H,https://www.qiuxiaoce.com
 QXC-69ad90caa9,2026-11-01,2026,Serie B,Regular Season - 10,Palermo,Vicenza Virtus,3,1,1,1,2.83,1.23,22,9,5,2,4,4,46,54,4,H,https://www.qiuxiaoce.com
 QXC-d962b7029b,2026-11-01,2026,Liga I,Regular Season - 14,Dinamo Bucuresti,Uta Arad,2,0,1,0,1.43,0.36,17,13,4,4,7,2,58,42,2,H,https://www.qiuxiaoce.com
-QXC-78d2d86fc8,2026-11-01,2026,Challenger Pro League,Regular Season - 9,AS Eupen,Excelsior Virton,1,2,1,0,3.2,0.58,19,11,7,3,6,4,52,48,3,A,https://www.qiuxiaoce.com
+QXC-78d2d86fc8,2026-11-01,2026,Challenger Pro League,Regular Season - 9,AS Eupen,Excelsior Virton,1,2,1,0,3.44,0.56,19,11,7,3,6,4,53,47,3,A,https://www.qiuxiaoce.com
 QXC-b787a3217b,2026-11-01,2026,Jupiler Pro League,Regular Season - 10,Charleroi,RAAL La Louvière,5,2,2,0,2.32,1.05,15,10,6,4,4,5,57,43,7,H,https://www.qiuxiaoce.com
 QXC-0f7ef30316,2026-11-01,2026,Eliteserien,Regular Season - 25,Valerenga,Tromso,4,0,2,0,2.36,0.33,18,3,9,0,3,2,70,30,4,H,https://www.qiuxiaoce.com
 QXC-627b4a633d,2026-11-01,2026,Primeira Liga,Regular Season - 10,Maritimo,Santa Clara,0,2,0,1,2.1,0.84,17,11,6,5,5,2,52,48,2,A,https://www.qiuxiaoce.com
@@ -682,7 +687,7 @@ QXC-60cb63d4e5,2026-10-31,2026,Serie A,Regular Season - 10,AC Milan,Inter,3,1,3,
 QXC-13f9fd9e3c,2026-10-31,2026,2. Bundesliga,Regular Season - 10,Karlsruher SC,1. FC Heidenheim,2,1,1,0,1.58,1.32,13,18,9,7,4,6,45,55,3,H,https://www.qiuxiaoce.com
 QXC-b6150c06bb,2026-10-31,2026,Super League,Regular Season - 12,FC Luzern,FC Sion,1,1,0,0,0.72,3.15,9,17,1,2,3,4,48,52,2,D,https://www.qiuxiaoce.com
 QXC-7650d13ae7,2026-10-31,2026,Ekstraklasa,Regular Season - 13,GKS Katowice,Widzew Łódź,3,2,1,0,2.69,1.21,9,13,6,4,3,5,34,66,5,H,https://www.qiuxiaoce.com
-QXC-09fe28ad4f,2026-10-31,2026,Challenger Pro League,Regular Season - 9,Club Brugge II,Sporting Hasselt,3,4,1,0,1.78,1.92,14,14,5,4,6,1,54,46,7,A,https://www.qiuxiaoce.com
+QXC-09fe28ad4f,2026-10-31,2026,Challenger Pro League,Regular Season - 9,Club Brugge II,Sporting Hasselt,3,4,1,0,1.72,2.48,14,14,4,4,6,1,54,46,7,A,https://www.qiuxiaoce.com
 QXC-597399e049,2026-10-31,2026,Ligue 2,Regular Season - 11,Guingamp,Saint Etienne,3,0,1,0,1.59,1.41,11,21,4,3,5,11,35,65,3,H,https://www.qiuxiaoce.com
 QXC-1f35c2737f,2026-10-31,2026,Serie B,Regular Season - 36,Botafogo SP,Sport Recife,1,1,1,1,0.94,0.88,18,11,1,4,11,0,54,46,2,D,https://www.qiuxiaoce.com
 QXC-a28d1d24c7,2026-10-31,2026,Serie A,Regular Season - 33,Coritiba,Vitoria,2,0,0,0,2.3,0.53,20,7,7,1,7,5,49,51,2,H,https://www.qiuxiaoce.com
@@ -837,7 +842,7 @@ QXC-3c39b554c0,2026-10-30,2026,Premier Division,Regular Season - 36,Dundalk,Sham
 QXC-f50b55be8a,2026-10-30,2026,Premier Division,Regular Season - 36,Drogheda United,Galway United,2,0,1,0,1.02,0.96,16,10,4,5,6,5,54,46,2,H,https://www.qiuxiaoce.com
 QXC-47d2d765a3,2026-10-30,2026,Bundesliga,Regular Season - 8,SV Elversberg,FSV Mainz 05,4,1,3,0,1.02,1.23,13,10,6,2,5,11,54,46,5,H,https://www.qiuxiaoce.com
 QXC-e817ea0aa4,2026-10-30,2026,Ekstraklasa,Regular Season - 13,Gornik Zabrze,Legia Warszawa,0,0,0,0,1.35,0.36,18,4,0,0,4,0,52,48,0,D,https://www.qiuxiaoce.com
-QXC-808aaf1e3b,2026-10-30,2026,Challenger Pro League,Regular Season - 9,Seraing United,Liège,1,0,1,0,0.75,0.29,12,4,4,1,3,6,57,43,1,H,https://www.qiuxiaoce.com
+QXC-808aaf1e3b,2026-10-30,2026,Challenger Pro League,Regular Season - 9,Seraing United,Liège,1,0,1,0,0.69,0.21,12,4,4,1,3,6,58,42,1,H,https://www.qiuxiaoce.com
 QXC-4659891714,2026-10-30,2026,Challenger Pro League,Regular Season - 9,KAA Gent II,K. Lierse S.K.,2,0,0,0,1.78,0.34,15,10,7,2,6,2,59,41,2,H,https://www.qiuxiaoce.com
 QXC-2663fc4b6e,2026-10-30,2026,Ligue 2,Regular Season - 11,Rodez,Dunkerque,1,0,1,0,2.08,0.62,13,12,6,2,5,4,28,72,1,H,https://www.qiuxiaoce.com
 QXC-0763483603,2026-10-30,2026,Ligue 2,Regular Season - 11,Nantes,Clermont Foot,1,1,1,0,0.77,0.33,10,3,5,1,4,4,45,55,2,D,https://www.qiuxiaoce.com
@@ -1283,6 +1288,7 @@ QXC-7711adb909,2026-10-24,2026,Championship,Regular Season - 12,Preston,West Bro
 QXC-0b8851bf03,2026-10-24,2026,Championship,Regular Season - 12,Lincoln,Burnley,4,1,1,1,1.94,2.37,21,8,7,4,2,5,61,39,5,H,https://www.qiuxiaoce.com
 QXC-468a574da8,2026-10-24,2026,Championship,Regular Season - 12,Cardiff,Birmingham,1,0,1,0,2.4,0.91,16,7,4,2,3,3,52,48,1,H,https://www.qiuxiaoce.com
 QXC-cd568437ee,2026-10-24,2026,Championship,Regular Season - 12,Blackburn,Wrexham,2,0,1,0,1.61,1.74,16,23,5,1,7,9,44,56,2,H,https://www.qiuxiaoce.com
+QXC-e3ff4d0205,2026-10-24,2026,Challenger Pro League,Regular Season - 8,Seraing United,Excelsior Virton,3,1,1,1,1.81,0.9,13,6,4,2,2,1,43,57,4,H,https://www.qiuxiaoce.com
 QXC-09ce74ac5c,2026-10-24,2026,Challenger Pro League,Regular Season - 8,KRC Genk II,Club Brugge II,0,0,0,0,1.48,0.9,17,16,3,4,4,7,46,54,0,D,https://www.qiuxiaoce.com
 QXC-ff08b36e30,2026-10-24,2026,Jupiler Pro League,Regular Season - 9,Antwerp,Charleroi,3,0,2,0,1.45,1.87,7,20,4,7,5,5,43,57,3,H,https://www.qiuxiaoce.com
 QXC-20f04692aa,2026-10-24,2026,Premier League,Regular Season - 8,Coventry,Fulham,0,1,0,0,0.58,0.61,13,12,2,3,4,6,36,64,1,A,https://www.qiuxiaoce.com
