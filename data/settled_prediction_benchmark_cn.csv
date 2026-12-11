@@ -1,4 +1,23 @@
 record_id,match_date,published_utc8,league,home_team,away_team,actual_score,half_score,confidence_tier,hit_direction,hit_goals,hit_htft,hit_score,hit_any,schema_version,report_url
+QXC-38238,2026-12-12,2026-12-11 22:37:31,奥超,奥地利卢斯特瑙,哈特贝格,0-5,0-3,low,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-010-ao-di-li-lu-si-te-nao-vs-ha-te-bei-ge-sai-qian-2/
+QXC-38234,2026-12-12,2026-12-11 22:08:23,罗甲,克卢日大学,克卢日,2-0,1-0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-009-ke-lu-ri-da-xue-vs-ke-lu-ri-sai-qian-fen-xi-zhu/
+QXC-38230,2026-12-12,2026-12-11 21:39:10,德乙,比勒费,凯泽,2-2,1-1,high,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-004-bi-lei-fei-vs-kai-ze-sai-qian-fen-xi-kai-ze/
+QXC-38225,2026-12-12,2026-12-11 21:14:27,波兰超,普沃茨克维斯瓦,琴斯托霍瓦,1-2,0-0,medium,1,1,1,1,1,v2,https://www.qiuxiaoce.com/bei-dan-003-pu-wo-ci-ke-wei-si-wa-vs-qin-si-tuo-huo-wa-sai-2/
+QXC-38198,2026-12-12,2026-12-11 15:20:01,德乙,马格德堡,纽伦堡,1-1,0-0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-wu-003-ma-ge-de-bao-vs-niu-lun-bao-sai-qian-fen-xi-zhu/
+QXC-38195,2026-12-11,2026-12-11 15:18:22,澳超,珀斯,墨尔本城,0-1,0-0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-wu-002-po-si-vs-mo-er-ben-cheng-sai-qian-fen-xi-feng/
+QXC-38192,2026-12-11,2026-12-11 15:16:51,澳超,阿德莱德,麦克阿瑟,0-1,0-1,medium,1,0,0,0,1,v2,https://www.qiuxiaoce.com/zhou-wu-001-a-de-lai-de-vs-mai-ke-a-se-sai-qian-fen-xi-fu/
+QXC-38180,2026-12-11,2026-12-11 06:09:36,墨超,蓝十字,瓜达拉哈拉,2-1,0-1,medium,1,0,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-086-lan-shi-zi-vs-gua-da-la-ha-la-sai-qian-fen-xi/
+QXC-38176,2026-12-11,2026-12-11 01:09:00,英甲,莱切斯特,谢周三,2-0,0-0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-085-lai-qie-si-te-vs-xie-zhou-san-sai-qian-fen-xi/
+QXC-38172,2026-12-11,2026-12-11 00:53:06,欧协,米亚尔比,帕福斯,0-1,0-1,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-084-mi-ya-er-bi-vs-pa-fu-si-sai-qian-fen-xi-11-tian/
+QXC-38169,2026-12-11,2026-12-11 00:50:46,欧协,图恩,根特,2-3,2-2,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-083-tu-en-vs-gen-te-sai-qian-fen-xi-fang-xian-zhong/
+QXC-38166,2026-12-11,2026-12-11 00:48:26,欧协,奥胡斯,特温特,1-0,0-0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-082-ao-hu-si-vs-te-wen-te-sai-qian-fen-xi-8-ren/
+QXC-38163,2026-12-11,2026-12-11 00:46:06,欧协,哈伊杜克,北西兰,0-4,0-2,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-081-ha-yi-du-ke-vs-bei-xi-lan-sai-qian-fen-xi-xiu/
+QXC-38160,2026-12-11,2026-12-11 00:43:46,欧协,哈茨,巴尼亚卢卡,1-0,0-0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-080-ha-ci-vs-ba-ni-ya-lu-ka-sai-qian-fen-xi-ha-ci/
+QXC-38157,2026-12-11,2026-12-11 00:41:16,欧联,索列夫,利勒斯特,3-3,1-1,high,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-078-suo-lie-fu-vs-li-lei-si-te-sai-qian-fen-xi-jin/
+QXC-38154,2026-12-11,2026-12-11 00:38:36,欧联,波兹南,费伦茨,2-1,1-1,medium,0,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-076-bo-zi-nan-vs-fei-lun-ci-sai-qian-fen-xi-can/
+QXC-38151,2026-12-11,2026-12-11 00:35:56,欧联,FC萨尔茨堡,布斯巴达,1-0,1-0,medium,1,0,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-075fc-sa-er-ci-bao-vs-bu-si-ba-da-sai-qian-fen-xi/
+QXC-38148,2026-12-11,2026-12-11 00:33:16,欧联,皇家社会,托林斯,3-2,0-1,medium,1,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-074-huang-jia-she-hui-vs-tuo-lin-si-sai-qian-fen-xi/
+QXC-38145,2026-12-11,2026-12-11 00:30:36,欧联,本菲卡,OFI克里特,6-1,3-0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-071-ben-fei-ka-vsofi-ke-li-te-sai-qian-fen-xi-zhu/
 QXC-38132,2026-12-11,2026-12-10 23:04:28,欧协,里加,亚特兰大,1-6,0-2,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-069-li-jia-vs-ya-te-lan-da-sai-qian-fen-xi-zhu-dui/
 QXC-38128,2026-12-11,2026-12-10 22:46:04,欧协,特拉布宗,亚布洛内茨,2-0,1-0,medium,1,1,1,1,1,v2,https://www.qiuxiaoce.com/bei-dan-068-te-la-bu-zong-vs-ya-bu-luo-nei-ci-sai-qian-fen/
 QXC-38125,2026-12-11,2026-12-10 22:43:44,欧协,布兰,布拉加,1-0,0-0,high,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-067-bu-lan-vs-bu-la-jia-sai-qian-fen-xi-fang-xian/
@@ -10,6 +29,11 @@ QXC-38110,2026-12-11,2026-12-10 22:31:34,欧联,亚拉腊,奈梅亨,2-3,2-1,medi
 QXC-38107,2026-12-11,2026-12-10 22:28:54,欧联,奥莫尼亚,凯尔特人,2-3,2-1,medium,1,0,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-060-ao-mo-ni-ya-vs-kai-er-te-ren-sai-qian-fen-xi-ti/
 QXC-38104,2026-12-11,2026-12-10 22:26:14,欧联,采列,奥林匹亚,1-1,1-0,high,1,1,0,1,1,v2,https://www.qiuxiaoce.com/bei-dan-058-cai-lie-vs-ao-lin-pi-ya-sai-qian-fen-xi-13/
 QXC-38101,2026-12-11,2026-12-10 22:23:34,欧联,雷恩,萨迪纳摩,2-1,0-1,high,1,1,0,1,1,v2,https://www.qiuxiaoce.com/bei-dan-056-lei-en-vs-sa-di-na-mo-sai-qian-fen-xi-huan/
+QXC-38082,2026-12-11,2026-12-10 15:52:12,欧协,圣图尔登,阿贾克斯,2-0,0-0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-si-010-sheng-tu-er-deng-vs-a-jia-ke-si-sai-qian-fen-xi/
+QXC-38079,2026-12-11,2026-12-10 15:50:42,欧联,伯恩茅斯,比尔森,2-3,2-1,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-si-009-bo-en-mao-si-vs-bi-er-sen-sai-qian-fen-xi-luo/
+QXC-38076,2026-12-11,2026-12-10 15:49:12,欧联,勒沃库森,贝西克塔,4-0,1-0,high,1,1,1,0,1,v2,https://www.qiuxiaoce.com/zhou-si-008-lei-wo-ku-sen-vs-bei-xi-ke-ta-sai-qian-fen-xi/
+QXC-38073,2026-12-11,2026-12-10 15:47:42,欧联,里昂,圣吉罗斯,2-2,1-1,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-si-007-li-ang-vs-sheng-ji-luo-si-sai-qian-fen-xi-9-ren/
+QXC-38070,2026-12-11,2026-12-10 15:46:12,欧联,AC米兰,桑德兰,3-0,3-0,high,1,0,0,0,1,v2,https://www.qiuxiaoce.com/zhou-si-006ac-mi-lan-vs-sang-de-lan-sai-qian-fen-xi-he-xin/
 QXC-38062,2026-12-11,2026-12-10 15:23:52,欧协,弗赖堡,帕纳辛纳,2-1,0-1,medium,1,1,0,1,1,v2,https://www.qiuxiaoce.com/zhou-si-005-fu-lai-bao-vs-pa-na-xin-na-sai-qian-fen-xi-ke/
 QXC-38059,2026-12-11,2026-12-10 15:22:12,欧联,阿尔克马,格风暴,1-0,0-0,high,1,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-si-004-a-er-ke-ma-vs-ge-feng-bao-sai-qian-fen-xi-liu/
 QXC-38056,2026-12-11,2026-12-10 15:20:42,欧联,安德莱,霍芬海姆,1-4,0-3,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-si-003-an-de-lai-vs-huo-fen-hai-mu-sai-qian-fen-xi-11/
