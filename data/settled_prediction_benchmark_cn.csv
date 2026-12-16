@@ -1,4 +1,15 @@
 ﻿record_id,match_date,published_utc8,league,home_team,away_team,home_score,away_score,half_home_score,half_away_score,confidence_tier,hit_direction,hit_goals,hit_htft,hit_score,hit_any,schema_version,report_url
+QXC-39175,2026-12-17,2026-12-16 12:48:26,国王杯,赫罗纳,阿拉维斯,0,3,0,2,medium,1,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-014-he-luo-na-vs-a-la-wei-si-sai-qian-fen-xi-zhu/
+QXC-39169,2026-12-17,2026-12-16 12:47:56,国王杯,卡斯特利翁,阿尔巴塞特,3,1,1,1,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-013-ka-si-te-li-weng-vs-a-er-ba-sai-te-sai-qian-fen/
+QXC-39163,2026-12-17,2026-12-16 12:47:26,希腊超,阿特罗米托斯,AEK雅典,0,3,0,0,medium,1,1,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-012-a-te-luo-mi-tuo-si-vsaek-ya-dian-sai-qian-fen/
+QXC-39148,2026-12-17,2026-12-16 12:44:56,洲际杯,巴黎圣曼,马姆洛迪,2,0,1,0,medium,0,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-san-003-ba-li-sheng-man-vs-ma-mu-luo-di-sai-qian-fen/
+QXC-39145,2026-12-16,2026-12-16 12:44:26,日职联,鹿岛鹿角,町田泽维,1,0,0,0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-san-002-lu-dao-lu-jiao-vs-ting-tian-ze-wei-sai-qian/
+QXC-39142,2026-12-16,2026-12-16 12:43:56,日职联,大阪钢巴,柏太阳神,1,0,0,0,high,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-san-001-da-ban-gang-ba-vs-bai-tai-yang-shen-sai-qian/
+QXC-39132,2026-12-16,2026-12-16 00:33:07,英联杯,曼城,布拉德福,5,0,2,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-008-man-cheng-vs-bu-la-de-fu-sai-qian-fen-xi-lun/
+QXC-39129,2026-12-16,2026-12-16 00:30:37,意大利杯,博洛尼亚,巴勒莫,1,1,1,0,medium,0,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-007-bo-luo-ni-ya-vs-ba-le-mo-sai-qian-fen-xi-yi-jia/
+QXC-39124,2026-12-16,2026-12-16 00:09:43,英甲,彼得伯勒,诺茨郡,1,4,0,2,medium,1,0,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-004-bi-de-bo-lei-vs-nuo-ci-jun-sai-qian-fen-xi-can/
+QXC-39121,2026-12-16,2026-12-16 00:07:23,英甲,巴恩斯利,米尔顿,1,1,1,1,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-003-ba-en-si-li-vs-mi-er-dun-sai-qian-fen-xi-14-lun/
+QXC-39118,2026-12-16,2026-12-16 00:05:03,英甲,唐卡斯特,牛津联,1,0,0,0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-002-tang-ka-si-te-vs-niu-jin-lian-sai-qian-fen-xi/
 QXC-39110,2026-12-15,2026-12-15 15:07:29,澳超,阿德莱德,布里斯班,0,1,0,1,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-er-001-a-de-lai-de-vs-bu-li-si-ban-sai-qian-fen-xi-liu/
 QXC-39104,2026-12-15,2026-12-14 23:39:40,西乙,埃尔登斯,FC安道尔,1,2,1,1,medium,0,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-271-ai-er-deng-si-vsfc-an-dao-er-sai-qian-fen-xi/
 QXC-39100,2026-12-15,2026-12-14 23:07:42,荷乙,埃门,海尔蒙特,2,3,0,1,medium,0,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-270-ai-men-vs-hai-er-meng-te-sai-qian-fen-xi-zhu/
