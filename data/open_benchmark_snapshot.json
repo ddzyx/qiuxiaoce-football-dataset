@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-16 20:31 UTC",
-  "generated_at_cst": "2026-12-17 04:31 CST",
+  "generated_at_utc": "2026-12-17 20:30 UTC",
+  "generated_at_cst": "2026-12-18 04:30 CST",
   "provider": {
     "name": "球小策 (QiuXiaoCe)",
     "url": "https://www.qiuxiaoce.com/",
@@ -16,54 +16,54 @@
     "license": "CC BY 4.0"
   },
   "global_stats": {
-    "active_tables": 127,
-    "estimated_total_rows": 32229940,
-    "total_fixtures": 95562,
-    "finished_fixtures": 92272,
+    "active_tables": 130,
+    "estimated_total_rows": 30966872,
+    "total_fixtures": 95583,
+    "finished_fixtures": 92322,
     "min_fixture_date": "2008-06-10",
-    "max_finished_date": "2026-12-16",
-    "leagues_covered": 306,
+    "max_finished_date": "2026-12-17",
+    "leagues_covered": 307,
     "seasons_covered": 21,
-    "xg_finished_fixtures": 27642,
+    "xg_finished_fixtures": 27704,
     "public_xg_lag_days": 30,
-    "public_xg_exported_matches": 25701,
-    "public_xg_max_date": "2026-11-16",
-    "shotmap_fixtures": 3474,
-    "team_aliases_distinct": 5141,
+    "public_xg_exported_matches": 25737,
+    "public_xg_max_date": "2026-11-17",
+    "shotmap_fixtures": 3516,
+    "team_aliases_distinct": 5142,
     "player_aliases_distinct": 65162,
-    "empirical_leagues_count": 118
+    "empirical_leagues_count": 119
   },
   "prediction_benchmark": {
     "all_history": {
-      "total_published": 7112,
-      "total_settled": 6617,
+      "total_published": 7129,
+      "total_settled": 6623,
       "min_date": "2025-12-03",
-      "max_date": "2026-12-17",
-      "hit_direction": 4147,
-      "direction_accuracy_pct": 62.67,
-      "hit_goals": 2914,
-      "goals_accuracy_pct": 44.04,
-      "hit_htft": 2963,
-      "htft_accuracy_pct": 44.78,
-      "hit_score": 1372,
-      "score_accuracy_pct": 20.73,
-      "hit_any": 5282,
-      "any_accuracy_pct": 79.82
+      "max_date": "2026-12-18",
+      "hit_direction": 4152,
+      "direction_accuracy_pct": 62.69,
+      "hit_goals": 2916,
+      "goals_accuracy_pct": 44.03,
+      "hit_htft": 2965,
+      "htft_accuracy_pct": 44.77,
+      "hit_score": 1375,
+      "score_accuracy_pct": 20.76,
+      "hit_any": 5287,
+      "any_accuracy_pct": 79.83
     },
     "v2_standard": {
-      "total_published": 5239,
-      "total_settled": 5239,
+      "total_published": 5245,
+      "total_settled": 5245,
       "min_date": "2026-03-09",
-      "max_date": "2026-12-17",
-      "hit_direction": 3280,
-      "direction_accuracy_pct": 62.61,
-      "hit_goals": 2304,
-      "goals_accuracy_pct": 43.98,
-      "hit_htft": 2333,
-      "htft_accuracy_pct": 44.53,
-      "hit_score": 1081,
-      "score_accuracy_pct": 20.63,
-      "hit_any": 4165,
+      "max_date": "2026-12-18",
+      "hit_direction": 3285,
+      "direction_accuracy_pct": 62.63,
+      "hit_goals": 2306,
+      "goals_accuracy_pct": 43.97,
+      "hit_htft": 2335,
+      "htft_accuracy_pct": 44.52,
+      "hit_score": 1084,
+      "score_accuracy_pct": 20.67,
+      "hit_any": 4170,
       "any_accuracy_pct": 79.5
     },
     "monthly_trend": [
@@ -165,11 +165,11 @@
       },
       {
         "month": "2026-12",
-        "settled": 641,
-        "hit_direction": 444,
-        "direction_accuracy_pct": 69.27,
-        "hit_goals": 273,
-        "hit_score": 126
+        "settled": 647,
+        "hit_direction": 449,
+        "direction_accuracy_pct": 69.4,
+        "hit_goals": 275,
+        "hit_score": 129
       }
     ],
     "league_breakdown": [
@@ -311,11 +311,11 @@
       },
       {
         "league": "挪超",
-        "settled": 140,
-        "hit_direction": 85,
-        "direction_accuracy_pct": 60.71,
-        "hit_goals": 66,
-        "hit_score": 31
+        "settled": 141,
+        "hit_direction": 86,
+        "direction_accuracy_pct": 60.99,
+        "hit_goals": 67,
+        "hit_score": 32
       },
       {
         "league": "荷乙",
@@ -412,7 +412,7 @@
       "zero_zero_rate": 0.0689,
       "xg_matches": 1450,
       "avg_xg_home": 1.372,
-      "avg_xg_away": 1.173
+      "avg_xg_away": 1.172
     },
     {
       "league_code": "QXC-LG-66a6cf07",
@@ -506,7 +506,7 @@
       "btts_rate": 0.5349,
       "zero_zero_rate": 0.0731,
       "xg_matches": 1198,
-      "avg_xg_home": 1.61,
+      "avg_xg_home": 1.611,
       "avg_xg_away": 1.295
     },
     {
@@ -601,7 +601,7 @@
       "btts_rate": 0.575,
       "zero_zero_rate": 0.0617,
       "xg_matches": 314,
-      "avg_xg_home": 1.667,
+      "avg_xg_home": 1.666,
       "avg_xg_away": 1.332
     },
     {
@@ -621,7 +621,7 @@
       "zero_zero_rate": 0.0514,
       "xg_matches": 165,
       "avg_xg_home": 1.583,
-      "avg_xg_away": 1.406
+      "avg_xg_away": 1.398
     },
     {
       "league_code": "QXC-LG-6d2bc3e2",
@@ -715,8 +715,8 @@
       "btts_rate": 0.603,
       "zero_zero_rate": 0.047,
       "xg_matches": 283,
-      "avg_xg_home": 1.73,
-      "avg_xg_away": 1.468
+      "avg_xg_home": 1.729,
+      "avg_xg_away": 1.459
     },
     {
       "league_code": "QXC-LG-5f12913c",
@@ -932,16 +932,16 @@
       "league_name": "Pro League",
       "league_name_zh": "沙特联",
       "country": "Saudi-Arabia",
-      "matches_total": 1131,
+      "matches_total": 1133,
       "min_date": "2016-08-11",
-      "max_date": "2026-12-16",
-      "avg_goals": 2.975,
-      "home_win_rate": 0.4253,
-      "draw_rate": 0.2414,
-      "away_win_rate": 0.3333,
-      "over25_rate": 0.5641,
-      "btts_rate": 0.5977,
-      "zero_zero_rate": 0.0557,
+      "max_date": "2026-12-17",
+      "avg_goals": 2.973,
+      "home_win_rate": 0.4254,
+      "draw_rate": 0.241,
+      "away_win_rate": 0.3336,
+      "over25_rate": 0.5631,
+      "btts_rate": 0.5966,
+      "zero_zero_rate": 0.0556,
       "xg_matches": 260,
       "avg_xg_home": 1.671,
       "avg_xg_away": 1.446
