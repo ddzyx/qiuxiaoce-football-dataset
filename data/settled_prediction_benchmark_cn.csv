@@ -1,7 +1,13 @@
 ﻿record_id,match_date,published_utc8,league,home_team,away_team,home_score,away_score,half_home_score,half_away_score,confidence_tier,hit_direction,hit_goals,hit_htft,hit_score,hit_any,schema_version,report_url
+QXC-39219,2026-12-18,2026-12-17 21:10:12,挪超,孔斯温厄尔,汉坎,1,1,0,1,medium,1,1,0,1,1,v2,https://www.qiuxiaoce.com/bei-dan-020-kong-si-wen-e-er-vs-han-kan-sai-qian-fen-xi-zhu/
+QXC-39178,2026-12-17,2026-12-16 12:48:56,波兰超,比亚韦,什切青波贡,1,0,1,0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-015-bi-ya-wei-vs-shen-qie-qing-bo-gong-sai-qian-fen/
 QXC-39175,2026-12-17,2026-12-16 12:48:26,国王杯,赫罗纳,阿拉维斯,0,3,0,2,medium,1,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-014-he-luo-na-vs-a-la-wei-si-sai-qian-fen-xi-zhu/
 QXC-39169,2026-12-17,2026-12-16 12:47:56,国王杯,卡斯特利翁,阿尔巴塞特,3,1,1,1,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-013-ka-si-te-li-weng-vs-a-er-ba-sai-te-sai-qian-fen/
 QXC-39163,2026-12-17,2026-12-16 12:47:26,希腊超,阿特罗米托斯,AEK雅典,0,3,0,0,medium,1,1,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-012-a-te-luo-mi-tuo-si-vsaek-ya-dian-sai-qian-fen/
+QXC-39171,2026-12-17,2026-12-16 12:46:56,荷兰杯,埃因霍温,维特斯,3,0,0,0,medium,1,0,1,1,1,v2,https://www.qiuxiaoce.com/zhou-san-007-ai-yin-huo-wen-vs-wei-te-si-sai-qian-fen-xi-4/
+QXC-39166,2026-12-17,2026-12-16 12:46:26,意大利杯,那不勒斯,佛罗伦萨,1,1,0,1,medium,1,1,0,1,1,v2,https://www.qiuxiaoce.com/zhou-san-006-na-bu-le-si-vs-fo-luo-lun-sa-sai-qian-fen-xi/
+QXC-39154,2026-12-17,2026-12-16 12:45:56,英联杯,利物浦,伯恩茅斯,4,2,2,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-san-005-li-wu-pu-vs-bo-en-mao-si-sai-qian-fen-xi-fan/
+QXC-39151,2026-12-17,2026-12-16 12:45:26,英联杯,水晶宫,桑德兰,1,0,1,0,medium,1,0,0,0,1,v2,https://www.qiuxiaoce.com/zhou-san-004-shui-jing-gong-vs-sang-de-lan-sai-qian-fen-xi/
 QXC-39148,2026-12-17,2026-12-16 12:44:56,洲际杯,巴黎圣曼,马姆洛迪,2,0,1,0,medium,0,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-san-003-ba-li-sheng-man-vs-ma-mu-luo-di-sai-qian-fen/
 QXC-39145,2026-12-16,2026-12-16 12:44:26,日职联,鹿岛鹿角,町田泽维,1,0,0,0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-san-002-lu-dao-lu-jiao-vs-ting-tian-ze-wei-sai-qian/
 QXC-39142,2026-12-16,2026-12-16 12:43:56,日职联,大阪钢巴,柏太阳神,1,0,0,0,high,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-san-001-da-ban-gang-ba-vs-bai-tai-yang-shen-sai-qian/
