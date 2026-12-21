@@ -1,4 +1,9 @@
 ﻿record_id,match_date,published_utc8,league,home_team,away_team,home_score,away_score,half_home_score,half_away_score,confidence_tier,hit_direction,hit_goals,hit_htft,hit_score,hit_any,schema_version,report_url
+QXC-39993,2026-12-22,2026-12-21 22:06:55,罗甲,CS克拉约瓦大学,加拉茨钢铁,6,0,1,0,high,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-200cs-ke-la-yue-wa-da-xue-vs-jia-la-ci-gang-tie-sai-2/
+QXC-39989,2026-12-22,2026-12-21 21:09:42,挪超,汉坎,孔斯温厄尔,1,0,1,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-199-han-kan-vs-kong-si-wen-e-er-sai-qian-fen-xi-mi/
+QXC-39962,2026-12-21,2026-12-21 10:08:56,澳超,麦克阿瑟,中央海岸,2,3,2,1,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-yi-001-mai-ke-a-se-vs-zhong-yang-hai-an-sai-qian-fen/
+QXC-39958,2026-12-21,2026-12-21 00:08:25,西乙,卡斯特利翁,格拉纳达,1,0,0,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-196-ka-si-te-li-weng-vs-ge-la-na-da-sai-qian-fen-xi/
+QXC-39954,2026-12-21,2026-12-20 23:08:06,荷甲,埃因霍温,兹沃勒,1,0,0,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-194-ai-yin-huo-wen-vs-zi-wo-le-sai-qian-fen-xi-she/
 QXC-39950,2026-12-21,2026-12-20 22:28:06,比甲,韦斯特洛,根特,3,2,2,0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-191-wei-si-te-luo-vs-gen-te-sai-qian-fen-xi-171/
 QXC-39946,2026-12-21,2026-12-20 22:18:48,罗甲,布加勒斯特迪纳摩,布加勒斯特快速,1,2,0,1,medium,0,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-189-bu-jia-lei-si-te-di-na-mo-vs-bu-jia-lei-si-te-2/
 QXC-39942,2026-12-21,2026-12-20 22:03:57,希腊超,阿里斯,AEK雅典,0,0,0,0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-187-a-li-si-vsaek-ya-dian-sai-qian-fen-xi-zhu-dui/
@@ -10,6 +15,8 @@ QXC-39927,2026-12-21,2026-12-20 21:51:57,西甲,阿拉维斯,埃尔切,2,0,0,0,m
 QXC-39917,2026-12-21,2026-12-20 21:07:24,意甲,热那亚,乌迪内斯,0,2,0,0,low,0,1,0,0,1,v2,https://www.qiuxiaoce.com/bei-dan-181-re-na-ya-vs-wu-di-nei-si-sai-qian-fen-xi-zhu/
 QXC-39913,2026-12-21,2026-12-20 20:39:02,希腊超,OFI克里特,卡拉马塔,1,0,0,0,medium,1,1,0,1,1,v2,https://www.qiuxiaoce.com/bei-dan-180ofi-ke-li-te-vs-ka-la-ma-ta-sai-qian-fen-xi-zhu/
 QXC-39909,2026-12-21,2026-12-20 20:28:09,意乙,巴勒莫,恩特拉,5,0,3,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-177-ba-le-mo-vs-en-te-la-sai-qian-fen-xi-ke-dui-lin/
+QXC-39819,2026-12-21,2026-12-20 16:05:47,意甲,亚特兰大,那不勒斯,2,2,1,2,medium,1,1,0,1,1,v2,https://www.qiuxiaoce.com/zhou-ri-015-ya-te-lan-da-vs-na-bu-le-si-sai-qian-fen-xi-na/
+QXC-39816,2026-12-21,2026-12-20 16:04:07,德甲,沙尔克,门兴,2,1,1,0,medium,0,1,0,0,1,v2,https://www.qiuxiaoce.com/zhou-ri-014-sha-er-ke-vs-men-xing-sai-qian-fen-xi-zhu-chang/
 QXC-39812,2026-12-21,2026-12-20 16:01:57,德甲,柏林联合,霍芬海姆,1,5,0,3,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-ri-013-bo-lin-lian-he-vs-huo-fen-hai-mu-sai-qian-fen/
 QXC-39809,2026-12-21,2026-12-20 16:00:27,英超,阿森纳,曼联,3,2,2,1,medium,1,1,1,0,1,v2,https://www.qiuxiaoce.com/zhou-ri-012-a-sen-na-vs-man-lian-sai-qian-fen-xi-sa-ka/
 QXC-39905,2026-12-20,2026-12-20 19:58:55,荷甲,前进之鹰,阿贾克斯,0,0,0,0,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-176-qian-jin-zhi-ying-vs-a-jia-ke-si-sai-qian-fen/
