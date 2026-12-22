@@ -1,6 +1,11 @@
 ﻿record_id,match_date,published_utc8,league,home_team,away_team,home_score,away_score,half_home_score,half_away_score,confidence_tier,hit_direction,hit_goals,hit_htft,hit_score,hit_any,schema_version,report_url
+QXC-39997,2026-12-22,2026-12-21 23:38:16,西乙,维戈塞尔塔B队,埃尔登斯,1,3,1,2,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/bei-dan-202-wei-ge-sai-er-ta-b-dui-vs-ai-er-deng-si-sai-2/
 QXC-39993,2026-12-22,2026-12-21 22:06:55,罗甲,CS克拉约瓦大学,加拉茨钢铁,6,0,1,0,high,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-200cs-ke-la-yue-wa-da-xue-vs-jia-la-ci-gang-tie-sai-2/
 QXC-39989,2026-12-22,2026-12-21 21:09:42,挪超,汉坎,孔斯温厄尔,1,0,1,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-199-han-kan-vs-kong-si-wen-e-er-sai-qian-fen-xi-mi/
+QXC-39984,2026-12-22,2026-12-21 15:18:27,葡超,法马利康,波尔图,3,4,1,3,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-yi-005-fa-ma-li-kang-vs-bo-er-tu-sai-qian-fen-xi-si-ri/
+QXC-39981,2026-12-22,2026-12-21 15:16:56,西甲,毕尔巴鄂,贝蒂斯,2,1,0,1,low,1,1,0,1,1,v2,https://www.qiuxiaoce.com/zhou-yi-004-bi-er-ba-e-vs-bei-di-si-sai-qian-fen-xi-wu-zhu/
+QXC-39978,2026-12-22,2026-12-21 15:15:27,英超,切尔西,维拉,0,2,0,2,medium,1,0,0,0,1,v2,https://www.qiuxiaoce.com/zhou-yi-003-qie-er-xi-vs-wei-la-sai-qian-fen-xi-fang-xian/
+QXC-39975,2026-12-22,2026-12-21 15:13:56,葡超,里奥阿维,本菲卡,2,5,1,2,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/zhou-yi-002-li-ao-a-wei-vs-ben-fei-ka-sai-qian-fen-xi-zhu/
 QXC-39962,2026-12-21,2026-12-21 10:08:56,澳超,麦克阿瑟,中央海岸,2,3,2,1,medium,0,0,0,0,0,v2,https://www.qiuxiaoce.com/zhou-yi-001-mai-ke-a-se-vs-zhong-yang-hai-an-sai-qian-fen/
 QXC-39958,2026-12-21,2026-12-21 00:08:25,西乙,卡斯特利翁,格拉纳达,1,0,0,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-196-ka-si-te-li-weng-vs-ge-la-na-da-sai-qian-fen-xi/
 QXC-39954,2026-12-21,2026-12-20 23:08:06,荷甲,埃因霍温,兹沃勒,1,0,0,0,medium,1,0,1,0,1,v2,https://www.qiuxiaoce.com/bei-dan-194-ai-yin-huo-wen-vs-zi-wo-le-sai-qian-fen-xi-she/
