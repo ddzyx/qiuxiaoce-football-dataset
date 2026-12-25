@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-24 20:30 UTC",
-  "generated_at_cst": "2026-12-25 04:30 CST",
+  "generated_at_utc": "2026-12-25 20:30 UTC",
+  "generated_at_cst": "2026-12-26 04:30 CST",
   "provider": {
     "name": "球小策 (QiuXiaoCe)",
     "url": "https://www.qiuxiaoce.com/",
@@ -16,22 +16,22 @@
     "license": "CC BY 4.0"
   },
   "global_stats": {
-    "active_tables": 115,
-    "estimated_total_rows": 22397233,
-    "total_fixtures": 109054,
-    "finished_fixtures": 106024,
+    "active_tables": 116,
+    "estimated_total_rows": 22541428,
+    "total_fixtures": 109057,
+    "finished_fixtures": 106041,
     "min_fixture_date": "2008-06-07",
-    "max_finished_date": "2026-12-24",
+    "max_finished_date": "2026-12-25",
     "leagues_covered": 314,
     "seasons_covered": 21,
-    "xg_finished_fixtures": 28035,
+    "xg_finished_fixtures": 28038,
     "public_xg_lag_days": 30,
-    "public_xg_exported_matches": 26228,
-    "public_xg_max_date": "2026-11-24",
+    "public_xg_exported_matches": 26272,
+    "public_xg_max_date": "2026-11-25",
     "shotmap_fixtures": 3886,
     "team_aliases_distinct": 5142,
     "player_aliases_distinct": 65162,
-    "empirical_leagues_count": 127
+    "empirical_leagues_count": 128
   },
   "prediction_benchmark": {
     "all_history": {
@@ -486,7 +486,7 @@
       "over25_rate": 0.587,
       "btts_rate": 0.5946,
       "zero_zero_rate": 0.0638,
-      "xg_matches": 2069,
+      "xg_matches": 2070,
       "avg_xg_home": 1.633,
       "avg_xg_away": 1.247
     },
@@ -505,9 +505,9 @@
       "over25_rate": 0.5488,
       "btts_rate": 0.4993,
       "zero_zero_rate": 0.0649,
-      "xg_matches": 598,
-      "avg_xg_home": 1.832,
-      "avg_xg_away": 1.362
+      "xg_matches": 607,
+      "avg_xg_home": 1.83,
+      "avg_xg_away": 1.367
     },
     {
       "league_code": "QXC-LG-b86374ec",
@@ -543,9 +543,9 @@
       "over25_rate": 0.4864,
       "btts_rate": 0.5297,
       "zero_zero_rate": 0.0713,
-      "xg_matches": 1171,
+      "xg_matches": 1175,
       "avg_xg_home": 1.424,
-      "avg_xg_away": 1.153
+      "avg_xg_away": 1.156
     },
     {
       "league_code": "QXC-LG-b5f7e7b7",
@@ -581,7 +581,7 @@
       "over25_rate": 0.4998,
       "btts_rate": 0.5332,
       "zero_zero_rate": 0.0693,
-      "xg_matches": 1105,
+      "xg_matches": 1112,
       "avg_xg_home": 1.442,
       "avg_xg_away": 1.257
     },
@@ -676,7 +676,7 @@
       "over25_rate": 0.4428,
       "btts_rate": 0.4956,
       "zero_zero_rate": 0.0695,
-      "xg_matches": 846,
+      "xg_matches": 847,
       "avg_xg_home": 1.462,
       "avg_xg_away": 1.034
     },
