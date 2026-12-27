@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-26 20:30 UTC",
-  "generated_at_cst": "2026-12-27 04:30 CST",
+  "generated_at_utc": "2026-12-27 20:30 UTC",
+  "generated_at_cst": "2026-12-28 04:30 CST",
   "provider": {
     "name": "球小策 (QiuXiaoCe)",
     "url": "https://www.qiuxiaoce.com/",
@@ -17,21 +17,21 @@
   },
   "global_stats": {
     "active_tables": 116,
-    "estimated_total_rows": 22562943,
-    "total_fixtures": 109060,
-    "finished_fixtures": 106157,
+    "estimated_total_rows": 22805464,
+    "total_fixtures": 109074,
+    "finished_fixtures": 106215,
     "min_fixture_date": "2008-06-07",
-    "max_finished_date": "2026-12-26",
-    "leagues_covered": 314,
+    "max_finished_date": "2026-12-27",
+    "leagues_covered": 317,
     "seasons_covered": 21,
-    "xg_finished_fixtures": 28094,
+    "xg_finished_fixtures": 28119,
     "public_xg_lag_days": 30,
-    "public_xg_exported_matches": 26329,
-    "public_xg_max_date": "2026-11-26",
-    "shotmap_fixtures": 3940,
+    "public_xg_exported_matches": 26393,
+    "public_xg_max_date": "2026-11-27",
+    "shotmap_fixtures": 3943,
     "team_aliases_distinct": 5142,
     "player_aliases_distinct": 65162,
-    "empirical_leagues_count": 128
+    "empirical_leagues_count": 129
   },
   "prediction_benchmark": {
     "all_history": {
@@ -391,27 +391,27 @@
       "over25_rate": 0.4986,
       "btts_rate": 0.5102,
       "zero_zero_rate": 0.0749,
-      "xg_matches": 1479,
+      "xg_matches": 1480,
       "avg_xg_home": 1.52,
-      "avg_xg_away": 1.154
+      "avg_xg_away": 1.155
     },
     {
       "league_code": "QXC-LG-66a6cf07",
       "league_name": "Premier League",
       "league_name_zh": "英超",
       "country": "England",
-      "matches_total": 6245,
+      "matches_total": 6248,
       "min_date": "2010-08-14",
-      "max_date": "2026-12-26",
+      "max_date": "2026-12-27",
       "avg_goals": 2.799,
       "home_win_rate": 0.4469,
-      "draw_rate": 0.2436,
-      "away_win_rate": 0.3095,
+      "draw_rate": 0.2434,
+      "away_win_rate": 0.3097,
       "over25_rate": 0.5371,
-      "btts_rate": 0.5249,
+      "btts_rate": 0.525,
       "zero_zero_rate": 0.0671,
-      "xg_matches": 1442,
-      "avg_xg_home": 1.633,
+      "xg_matches": 1443,
+      "avg_xg_home": 1.632,
       "avg_xg_away": 1.33
     },
     {
@@ -429,8 +429,8 @@
       "over25_rate": 0.511,
       "btts_rate": 0.5278,
       "zero_zero_rate": 0.0734,
-      "xg_matches": 1460,
-      "avg_xg_home": 1.376,
+      "xg_matches": 1461,
+      "avg_xg_home": 1.375,
       "avg_xg_away": 1.175
     },
     {
@@ -448,9 +448,9 @@
       "over25_rate": 0.4883,
       "btts_rate": 0.5156,
       "zero_zero_rate": 0.0774,
-      "xg_matches": 1207,
+      "xg_matches": 1208,
       "avg_xg_home": 1.613,
-      "avg_xg_away": 1.295
+      "avg_xg_away": 1.296
     },
     {
       "league_code": "QXC-LG-ba438cfe",
@@ -467,9 +467,9 @@
       "over25_rate": 0.5869,
       "btts_rate": 0.574,
       "zero_zero_rate": 0.059,
-      "xg_matches": 1179,
+      "xg_matches": 1180,
       "avg_xg_home": 1.718,
-      "avg_xg_away": 1.357
+      "avg_xg_away": 1.358
     },
     {
       "league_code": "QXC-LG-0a5cae61",
@@ -524,8 +524,8 @@
       "over25_rate": 0.6103,
       "btts_rate": 0.5888,
       "zero_zero_rate": 0.0408,
-      "xg_matches": 1024,
-      "avg_xg_home": 1.698,
+      "xg_matches": 1025,
+      "avg_xg_home": 1.699,
       "avg_xg_away": 1.315
     },
     {
@@ -543,7 +543,7 @@
       "over25_rate": 0.4861,
       "btts_rate": 0.5303,
       "zero_zero_rate": 0.0714,
-      "xg_matches": 1175,
+      "xg_matches": 1176,
       "avg_xg_home": 1.424,
       "avg_xg_away": 1.156
     },
@@ -552,17 +552,17 @@
       "league_name": "Primeira Liga",
       "league_name_zh": "葡超",
       "country": "Portugal",
-      "matches_total": 2549,
+      "matches_total": 2550,
       "min_date": "2010-08-22",
-      "max_date": "2026-12-22",
-      "avg_goals": 2.658,
-      "home_win_rate": 0.4417,
-      "draw_rate": 0.2299,
-      "away_win_rate": 0.3284,
-      "over25_rate": 0.5108,
-      "btts_rate": 0.4939,
-      "zero_zero_rate": 0.0632,
-      "xg_matches": 1006,
+      "max_date": "2026-12-27",
+      "avg_goals": 2.659,
+      "home_win_rate": 0.442,
+      "draw_rate": 0.2298,
+      "away_win_rate": 0.3282,
+      "over25_rate": 0.511,
+      "btts_rate": 0.4937,
+      "zero_zero_rate": 0.0631,
+      "xg_matches": 1007,
       "avg_xg_home": 1.386,
       "avg_xg_away": 1.142
     },
@@ -619,28 +619,28 @@
       "over25_rate": 0.5758,
       "btts_rate": 0.5758,
       "zero_zero_rate": 0.0614,
-      "xg_matches": 323,
-      "avg_xg_home": 1.672,
-      "avg_xg_away": 1.337
+      "xg_matches": 325,
+      "avg_xg_home": 1.675,
+      "avg_xg_away": 1.335
     },
     {
       "league_code": "QXC-LG-2c140c24",
       "league_name": "A-League",
       "league_name_zh": "澳超",
       "country": "Australia",
-      "matches_total": 2129,
+      "matches_total": 2131,
       "min_date": "2011-10-08",
-      "max_date": "2026-12-26",
+      "max_date": "2026-12-27",
       "avg_goals": 2.997,
-      "home_win_rate": 0.4481,
-      "draw_rate": 0.2353,
-      "away_win_rate": 0.3166,
-      "over25_rate": 0.5881,
-      "btts_rate": 0.5979,
-      "zero_zero_rate": 0.0517,
-      "xg_matches": 170,
-      "avg_xg_home": 1.582,
-      "avg_xg_away": 1.39
+      "home_win_rate": 0.4486,
+      "draw_rate": 0.2351,
+      "away_win_rate": 0.3163,
+      "over25_rate": 0.5885,
+      "btts_rate": 0.5974,
+      "zero_zero_rate": 0.0516,
+      "xg_matches": 171,
+      "avg_xg_home": 1.579,
+      "avg_xg_away": 1.387
     },
     {
       "league_code": "QXC-LG-6d2bc3e2",
@@ -676,27 +676,27 @@
       "over25_rate": 0.4428,
       "btts_rate": 0.4956,
       "zero_zero_rate": 0.0695,
-      "xg_matches": 848,
+      "xg_matches": 849,
       "avg_xg_home": 1.462,
-      "avg_xg_away": 1.034
+      "avg_xg_away": 1.035
     },
     {
       "league_code": "QXC-LG-8af3a795",
       "league_name": "Jupiler Pro League",
       "league_name_zh": "比甲",
       "country": "Belgium",
-      "matches_total": 1727,
+      "matches_total": 1733,
       "min_date": "2010-08-15",
-      "max_date": "2026-12-26",
-      "avg_goals": 2.867,
-      "home_win_rate": 0.432,
-      "draw_rate": 0.2513,
-      "away_win_rate": 0.3167,
-      "over25_rate": 0.5559,
-      "btts_rate": 0.5576,
-      "zero_zero_rate": 0.0631,
-      "xg_matches": 1028,
-      "avg_xg_home": 1.598,
+      "max_date": "2026-12-27",
+      "avg_goals": 2.866,
+      "home_win_rate": 0.4316,
+      "draw_rate": 0.251,
+      "away_win_rate": 0.3174,
+      "over25_rate": 0.5563,
+      "btts_rate": 0.5568,
+      "zero_zero_rate": 0.0629,
+      "xg_matches": 1029,
+      "avg_xg_home": 1.599,
       "avg_xg_away": 1.316
     },
     {
@@ -733,9 +733,9 @@
       "over25_rate": 0.6136,
       "btts_rate": 0.603,
       "zero_zero_rate": 0.0467,
-      "xg_matches": 296,
-      "avg_xg_home": 1.723,
-      "avg_xg_away": 1.462
+      "xg_matches": 299,
+      "avg_xg_home": 1.734,
+      "avg_xg_away": 1.463
     },
     {
       "league_code": "QXC-LG-5f12913c",
@@ -771,25 +771,25 @@
       "over25_rate": 0.5101,
       "btts_rate": 0.5566,
       "zero_zero_rate": 0.0686,
-      "xg_matches": 347,
-      "avg_xg_home": 1.501,
-      "avg_xg_away": 1.263
+      "xg_matches": 349,
+      "avg_xg_home": 1.498,
+      "avg_xg_away": 1.261
     },
     {
       "league_code": "QXC-LG-6a1b912c",
       "league_name": "Premiership",
       "league_name_zh": "苏超",
       "country": "Scotland",
-      "matches_total": 1536,
+      "matches_total": 1537,
       "min_date": "2010-08-14",
-      "max_date": "2026-12-26",
-      "avg_goals": 2.775,
-      "home_win_rate": 0.4342,
-      "draw_rate": 0.2396,
-      "away_win_rate": 0.3262,
-      "over25_rate": 0.5378,
-      "btts_rate": 0.5098,
-      "zero_zero_rate": 0.0632,
+      "max_date": "2026-12-27",
+      "avg_goals": 2.774,
+      "home_win_rate": 0.4346,
+      "draw_rate": 0.2394,
+      "away_win_rate": 0.326,
+      "over25_rate": 0.5374,
+      "btts_rate": 0.5094,
+      "zero_zero_rate": 0.0631,
       "xg_matches": 234,
       "avg_xg_home": 1.58,
       "avg_xg_away": 1.31
@@ -830,7 +830,7 @@
       "zero_zero_rate": 0.0535,
       "xg_matches": 622,
       "avg_xg_home": 1.667,
-      "avg_xg_away": 1.275
+      "avg_xg_away": 1.276
     },
     {
       "league_code": "QXC-LG-6d64c541",
@@ -942,9 +942,9 @@
       "over25_rate": 0.5638,
       "btts_rate": 0.5963,
       "zero_zero_rate": 0.0554,
-      "xg_matches": 264,
-      "avg_xg_home": 1.666,
-      "avg_xg_away": 1.459
+      "xg_matches": 267,
+      "avg_xg_home": 1.673,
+      "avg_xg_away": 1.456
     }
   ]
 }
