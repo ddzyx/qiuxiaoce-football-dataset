@@ -1,60 +1,60 @@
 ﻿league_code,league_name,league_name_zh,country,matches_total,min_date,max_date,avg_goals,home_win_rate,draw_rate,away_win_rate,over25_rate,btts_rate,zero_zero_rate,xg_matches,avg_xg_home,avg_xg_away,data_provider
-QXC-LG-d1572b41,La Liga,西甲,Spain,6251,2010-08-28,2026-12-21,2.68,0.465,0.2504,0.2846,0.4986,0.5102,0.0749,1484,1.519,1.157,https://www.qiuxiaoce.com
-QXC-LG-66a6cf07,Premier League,英超,England,6249,2010-08-14,2026-12-27,2.799,0.4468,0.2436,0.3096,0.537,0.525,0.0671,1446,1.633,1.331,https://www.qiuxiaoce.com
-QXC-LG-54ead29e,Serie A,意甲,Italy,6241,2010-08-28,2026-12-20,2.707,0.4336,0.2578,0.3086,0.511,0.5278,0.0734,1464,1.376,1.176,https://www.qiuxiaoce.com
-QXC-LG-40eefa39,Ligue 1,法甲,France,5892,2010-08-07,2026-12-13,2.635,0.4414,0.2646,0.294,0.4883,0.5156,0.0774,1213,1.613,1.298,https://www.qiuxiaoce.com
-QXC-LG-ba438cfe,Bundesliga,德甲,Germany,5038,2010-08-20,2026-12-20,3.037,0.4472,0.2443,0.3085,0.5869,0.574,0.059,1185,1.721,1.357,https://www.qiuxiaoce.com
-QXC-LG-0a5cae61,Major League Soccer,美职联,USA,3540,2012-03-24,2026-12-19,2.989,0.4842,0.2466,0.2692,0.587,0.5946,0.0638,2076,1.633,1.246,https://www.qiuxiaoce.com
+QXC-LG-d1572b41,La Liga,西甲,Spain,6251,2010-08-28,2026-12-21,2.68,0.465,0.2504,0.2846,0.4986,0.5102,0.0749,1488,1.518,1.158,https://www.qiuxiaoce.com
+QXC-LG-66a6cf07,Premier League,英超,England,6249,2010-08-14,2026-12-27,2.799,0.4468,0.2436,0.3096,0.537,0.525,0.0671,1452,1.632,1.331,https://www.qiuxiaoce.com
+QXC-LG-54ead29e,Serie A,意甲,Italy,6241,2010-08-28,2026-12-20,2.707,0.4336,0.2578,0.3086,0.511,0.5278,0.0734,1468,1.377,1.175,https://www.qiuxiaoce.com
+QXC-LG-40eefa39,Ligue 1,法甲,France,5892,2010-08-07,2026-12-13,2.635,0.4414,0.2646,0.294,0.4883,0.5156,0.0774,1216,1.612,1.299,https://www.qiuxiaoce.com
+QXC-LG-ba438cfe,Bundesliga,德甲,Germany,5038,2010-08-20,2026-12-20,3.037,0.4472,0.2443,0.3085,0.5869,0.574,0.059,1188,1.72,1.359,https://www.qiuxiaoce.com
+QXC-LG-0a5cae61,Major League Soccer,美职联,USA,3540,2012-03-24,2026-12-19,2.989,0.4842,0.2466,0.2692,0.587,0.5946,0.0638,2078,1.633,1.247,https://www.qiuxiaoce.com
 QXC-LG-cdde7250,UEFA Champions League,欧冠,World,3515,2011-06-28,2026-12-09,2.911,0.4771,0.2162,0.3067,0.5488,0.4993,0.0649,607,1.83,1.367,https://www.qiuxiaoce.com
-QXC-LG-b86374ec,Eredivisie,荷甲,Netherlands,3115,2010-08-07,2026-12-20,3.182,0.4491,0.2385,0.3124,0.6103,0.5888,0.0408,1028,1.701,1.314,https://www.qiuxiaoce.com
-QXC-LG-8fdb42d6,Championship,英冠,England,2872,2011-08-06,2026-12-26,2.584,0.4307,0.2667,0.3026,0.4861,0.5303,0.0714,1186,1.424,1.157,https://www.qiuxiaoce.com
-QXC-LG-b5f7e7b7,Primeira Liga,葡超,Portugal,2551,2010-08-22,2026-12-28,2.659,0.4418,0.2297,0.3285,0.5108,0.4935,0.0631,1011,1.386,1.142,https://www.qiuxiaoce.com
-QXC-LG-71ec25b2,J1 League,日职联,Japan,2397,2012-03-10,2026-12-19,2.665,0.4093,0.2507,0.34,0.4998,0.5332,0.0693,1117,1.443,1.257,https://www.qiuxiaoce.com
+QXC-LG-b86374ec,Eredivisie,荷甲,Netherlands,3115,2010-08-07,2026-12-20,3.182,0.4491,0.2385,0.3124,0.6103,0.5888,0.0408,1033,1.701,1.315,https://www.qiuxiaoce.com
+QXC-LG-8fdb42d6,Championship,英冠,England,2873,2011-08-06,2026-12-29,2.583,0.4306,0.2666,0.3028,0.4859,0.5301,0.0714,1187,1.425,1.157,https://www.qiuxiaoce.com
+QXC-LG-b5f7e7b7,Primeira Liga,葡超,Portugal,2553,2010-08-22,2026-12-28,2.659,0.4418,0.2299,0.3282,0.5108,0.4939,0.0631,1013,1.388,1.142,https://www.qiuxiaoce.com
+QXC-LG-71ec25b2,J1 League,日职联,Japan,2397,2012-03-10,2026-12-19,2.665,0.4093,0.2507,0.34,0.4998,0.5332,0.0693,1122,1.445,1.255,https://www.qiuxiaoce.com
 QXC-LG-e9ea5a95,Ligue 2,法乙,France,2284,2010-08-06,2026-12-14,2.455,0.4313,0.2907,0.278,0.4461,0.4908,0.0937,78,1.491,1.288,https://www.qiuxiaoce.com
-QXC-LG-a2f903d3,2. Bundesliga,德乙,Germany,2263,2011-07-18,2026-12-20,2.929,0.4485,0.2638,0.2877,0.5758,0.5758,0.0614,329,1.685,1.33,https://www.qiuxiaoce.com
-QXC-LG-2c140c24,A-League,澳超,Australia,2132,2011-10-08,2026-12-28,2.997,0.4484,0.2355,0.3161,0.5882,0.5976,0.0516,172,1.583,1.392,https://www.qiuxiaoce.com
+QXC-LG-a2f903d3,2. Bundesliga,德乙,Germany,2263,2011-07-18,2026-12-20,2.929,0.4485,0.2638,0.2877,0.5758,0.5758,0.0614,332,1.684,1.325,https://www.qiuxiaoce.com
+QXC-LG-2c140c24,A-League,澳超,Australia,2133,2011-10-08,2026-12-29,2.997,0.4482,0.2353,0.3165,0.5884,0.5977,0.0516,172,1.583,1.392,https://www.qiuxiaoce.com
 QXC-LG-6d2bc3e2,UEFA Europa Conference League,欧协,World,2024,2021-07-06,2026-12-17,2.849,0.4867,0.2159,0.2974,0.5395,0.5035,0.0637,522,1.576,1.163,https://www.qiuxiaoce.com
-QXC-LG-a1254d6c,Serie A,巴甲,Brazil,1913,2010-05-08,2026-12-03,2.439,0.4893,0.265,0.2457,0.4428,0.4956,0.0695,849,1.462,1.035,https://www.qiuxiaoce.com
-QXC-LG-8af3a795,Jupiler Pro League,比甲,Belgium,1733,2010-08-15,2026-12-27,2.866,0.4316,0.251,0.3174,0.5563,0.5568,0.0629,1033,1.597,1.316,https://www.qiuxiaoce.com
-QXC-LG-5cec57ab,Liga Profesional Argentina,阿甲,Argentina,1696,2015-02-14,2026-12-12,2.172,0.4169,0.2995,0.2836,0.3762,0.4452,0.1238,613,1.234,0.99,https://www.qiuxiaoce.com
-QXC-LG-321a5262,Eerste Divisie,荷乙,Netherlands,1690,2016-08-05,2026-12-19,3.173,0.4621,0.2172,0.3207,0.6136,0.603,0.0467,299,1.734,1.463,https://www.qiuxiaoce.com
-QXC-LG-5f12913c,K League 1,韩K联,South-Korea,1654,2016-03-12,2026-12-12,2.606,0.399,0.2811,0.3198,0.4831,0.5472,0.0877,176,1.476,1.386,https://www.qiuxiaoce.com
-QXC-LG-e145e45b,Liga MX,墨超,Mexico,1633,2016-07-17,2026-12-14,2.724,0.4483,0.2737,0.278,0.5101,0.5566,0.0686,349,1.498,1.261,https://www.qiuxiaoce.com
-QXC-LG-6a1b912c,Premiership,苏超,Scotland,1537,2010-08-14,2026-12-27,2.774,0.4346,0.2394,0.326,0.5374,0.5094,0.0631,239,1.59,1.316,https://www.qiuxiaoce.com
+QXC-LG-a1254d6c,Serie A,巴甲,Brazil,1913,2010-05-08,2026-12-03,2.439,0.4893,0.265,0.2457,0.4428,0.4956,0.0695,856,1.463,1.036,https://www.qiuxiaoce.com
+QXC-LG-8af3a795,Jupiler Pro League,比甲,Belgium,1733,2010-08-15,2026-12-27,2.866,0.4316,0.251,0.3174,0.5563,0.5568,0.0629,1037,1.596,1.317,https://www.qiuxiaoce.com
+QXC-LG-5cec57ab,Liga Profesional Argentina,阿甲,Argentina,1696,2015-02-14,2026-12-12,2.172,0.4169,0.2995,0.2836,0.3762,0.4452,0.1238,616,1.235,0.995,https://www.qiuxiaoce.com
+QXC-LG-321a5262,Eerste Divisie,荷乙,Netherlands,1690,2016-08-05,2026-12-19,3.173,0.4621,0.2172,0.3207,0.6136,0.603,0.0467,300,1.732,1.464,https://www.qiuxiaoce.com
+QXC-LG-5f12913c,K League 1,韩K联,South-Korea,1654,2016-03-12,2026-12-12,2.606,0.399,0.2811,0.3198,0.4831,0.5472,0.0877,177,1.479,1.385,https://www.qiuxiaoce.com
+QXC-LG-e145e45b,Liga MX,墨超,Mexico,1633,2016-07-17,2026-12-14,2.724,0.4483,0.2737,0.278,0.5101,0.5566,0.0686,351,1.498,1.269,https://www.qiuxiaoce.com
+QXC-LG-6a1b912c,Premiership,苏超,Scotland,1537,2010-08-14,2026-12-27,2.774,0.4346,0.2394,0.326,0.5374,0.5094,0.0631,240,1.589,1.314,https://www.qiuxiaoce.com
 QXC-LG-470fbcfd,League One,英甲,England,1391,2011-08-27,2026-12-26,2.55,0.4062,0.2725,0.3214,0.4838,0.5219,0.0805,383,1.581,1.426,https://www.qiuxiaoce.com
 QXC-LG-b74061a6,UEFA Europa League,欧联,World,1308,2015-03-12,2026-12-10,2.927,0.4817,0.1911,0.3272,0.5719,0.5222,0.0535,622,1.667,1.276,https://www.qiuxiaoce.com
 QXC-LG-6d64c541,League Two,英乙,England,1292,2011-08-06,2026-12-26,2.662,0.4211,0.2655,0.3135,0.4969,0.5449,0.0673,443,1.565,1.257,https://www.qiuxiaoce.com
 QXC-LG-bd482cf1,Veikkausliiga,芬超,Finland,1236,2012-04-19,2026-11-08,2.614,0.4272,0.2581,0.3147,0.479,0.5024,0.0793,72,1.728,1.346,https://www.qiuxiaoce.com
 QXC-LG-9300a910,Coupe de France,法国杯,France,1203,2011-12-11,2026-12-20,3.074,0.2851,0.217,0.4979,0.581,0.4988,0.0632,0,,,https://www.qiuxiaoce.com
 QXC-LG-a58afd44,K League 2,韩K2,South-Korea,1201,2016-04-10,2026-12-05,2.506,0.3664,0.2956,0.3381,0.4604,0.5129,0.0941,0,,,https://www.qiuxiaoce.com
-QXC-LG-279efd79,Allsvenskan,瑞典超,Sweden,1164,2016-04-03,2026-12-06,2.827,0.4442,0.2397,0.3162,0.5361,0.5155,0.061,288,1.584,1.4,https://www.qiuxiaoce.com
+QXC-LG-279efd79,Allsvenskan,瑞典超,Sweden,1164,2016-04-03,2026-12-06,2.827,0.4442,0.2397,0.3162,0.5361,0.5155,0.061,296,1.578,1.398,https://www.qiuxiaoce.com
 QXC-LG-4986e198,Pro League,沙特联,Saudi-Arabia,1137,2016-08-11,2026-12-21,2.98,0.4248,0.241,0.3342,0.5638,0.5963,0.0554,270,1.665,1.457,https://www.qiuxiaoce.com
-QXC-LG-44b81aab,Eliteserien,挪超,Norway,1124,2016-03-14,2026-12-21,3.177,0.4564,0.2251,0.3185,0.6299,0.6023,0.0445,495,1.741,1.395,https://www.qiuxiaoce.com
+QXC-LG-44b81aab,Eliteserien,挪超,Norway,1124,2016-03-14,2026-12-21,3.177,0.4564,0.2251,0.3185,0.6299,0.6023,0.0445,500,1.745,1.393,https://www.qiuxiaoce.com
 QXC-LG-58de28c2,Friendlies Clubs,俱乐部友谊赛,World,982,2026-06-27,2026-12-29,3.314,0.4898,0.2026,0.3075,0.6365,0.5723,0.0489,1,1.9,1.94,https://www.qiuxiaoce.com
-QXC-LG-fa48072b,Segunda División,西乙,Spain,976,2016-08-20,2026-12-21,2.523,0.4477,0.2725,0.2797,0.4539,0.5195,0.0871,283,1.611,1.216,https://www.qiuxiaoce.com
+QXC-LG-fa48072b,Segunda División,西乙,Spain,976,2016-08-20,2026-12-21,2.523,0.4477,0.2725,0.2797,0.4539,0.5195,0.0871,287,1.607,1.212,https://www.qiuxiaoce.com
 QXC-LG-a6d121ef,CONMEBOL Libertadores,解放者杯,World,930,2019-03-07,2026-11-28,2.449,0.5054,0.2419,0.2527,0.4419,0.443,0.0925,444,1.391,0.88,https://www.qiuxiaoce.com
 QXC-LG-7e62685c,Friendlies,友谊赛,World,901,2017-01-04,2026-12-17,2.777,0.4806,0.2331,0.2863,0.5172,0.4828,0.0799,26,1.362,0.876,https://www.qiuxiaoce.com
 QXC-LG-5afa9fe8,CONMEBOL Sudamericana,南俱杯,World,874,2020-02-04,2026-11-21,2.422,0.4394,0.2654,0.2952,0.4497,0.4348,0.111,155,1.406,0.979,https://www.qiuxiaoce.com
 QXC-LG-11eaf1ee,Copa del Rey,国王杯,Spain,824,2018-09-05,2026-12-17,3.064,0.2803,0.1189,0.6007,0.5874,0.4745,0.0364,44,1.118,2.418,https://www.qiuxiaoce.com
-QXC-LG-f6427d6a,Serie B,意乙,Italy,766,2016-10-09,2026-12-27,2.514,0.4308,0.3277,0.2415,0.4543,0.5457,0.0718,329,1.543,1.182,https://www.qiuxiaoce.com
-QXC-LG-a3ed421a,Super League,瑞士超,Switzerland,741,2016-07-23,2026-12-20,3.198,0.4332,0.2672,0.2996,0.6343,0.6451,0.0459,321,1.805,1.475,https://www.qiuxiaoce.com
-QXC-LG-0915e6ea,Liga I,罗甲,Romania,735,2016-07-30,2026-12-21,2.562,0.449,0.2707,0.2803,0.4585,0.5007,0.0789,458,1.594,1.212,https://www.qiuxiaoce.com
+QXC-LG-f6427d6a,Serie B,意乙,Italy,766,2016-10-09,2026-12-27,2.514,0.4308,0.3277,0.2415,0.4543,0.5457,0.0718,333,1.545,1.184,https://www.qiuxiaoce.com
+QXC-LG-a3ed421a,Super League,瑞士超,Switzerland,741,2016-07-23,2026-12-20,3.198,0.4332,0.2672,0.2996,0.6343,0.6451,0.0459,324,1.809,1.478,https://www.qiuxiaoce.com
+QXC-LG-0915e6ea,Liga I,罗甲,Romania,735,2016-07-30,2026-12-21,2.562,0.449,0.2707,0.2803,0.4585,0.5007,0.0789,460,1.595,1.21,https://www.qiuxiaoce.com
 QXC-LG-34d1a2e1,FA Cup,英足总杯,England,710,2011-11-12,2026-12-07,3.163,0.4704,0.1775,0.3521,0.6141,0.5437,0.0394,26,1.662,1.777,https://www.qiuxiaoce.com
-QXC-LG-62d274e5,Primera División,智利甲,Chile,657,2018-02-23,2026-12-14,2.721,0.4688,0.2283,0.3029,0.5297,0.5464,0.0502,116,1.577,1.172,https://www.qiuxiaoce.com
-QXC-LG-70b8f222,Ekstraklasa,波兰超,Poland,650,2018-07-22,2026-12-17,2.805,0.4646,0.2646,0.2708,0.5385,0.5908,0.0662,391,1.653,1.363,https://www.qiuxiaoce.com
+QXC-LG-62d274e5,Primera División,智利甲,Chile,657,2018-02-23,2026-12-14,2.721,0.4688,0.2283,0.3029,0.5297,0.5464,0.0502,122,1.577,1.19,https://www.qiuxiaoce.com
+QXC-LG-70b8f222,Ekstraklasa,波兰超,Poland,650,2018-07-22,2026-12-17,2.805,0.4646,0.2646,0.2708,0.5385,0.5908,0.0662,394,1.655,1.361,https://www.qiuxiaoce.com
 QXC-LG-0359898e,Premier Division,爱超,Ireland,637,2019-02-15,2026-11-07,2.473,0.4333,0.2857,0.281,0.4474,0.5196,0.0895,129,1.549,1.258,https://www.qiuxiaoce.com
 QXC-LG-80bdae95,Championship,苏冠,Scotland,622,2010-08-07,2026-12-26,2.539,0.4116,0.2862,0.3023,0.4678,0.4823,0.1125,0,,,https://www.qiuxiaoce.com
 QXC-LG-76a4e6ea,Challenge League,瑞士甲,Switzerland,585,2016-08-07,2026-12-19,3.142,0.4444,0.2376,0.3179,0.6154,0.5795,0.0632,0,,,https://www.qiuxiaoce.com
-QXC-LG-62a9268e,Superliga,丹麦超,Denmark,570,2011-07-30,2026-12-07,2.956,0.4105,0.2737,0.3158,0.5649,0.5912,0.0544,281,1.69,1.368,https://www.qiuxiaoce.com
-QXC-LG-92f06b91,Czech Liga,捷甲,Czech-Republic,552,2018-07-22,2026-12-14,2.649,0.4058,0.2554,0.3388,0.5036,0.5163,0.0797,316,1.588,1.213,https://www.qiuxiaoce.com
-QXC-LG-726a7438,Segunda Liga,葡甲,Portugal,540,2016-08-06,2026-12-27,2.431,0.3981,0.2722,0.3296,0.45,0.5056,0.1,0,,,https://www.qiuxiaoce.com
+QXC-LG-62a9268e,Superliga,丹麦超,Denmark,570,2011-07-30,2026-12-07,2.956,0.4105,0.2737,0.3158,0.5649,0.5912,0.0544,285,1.688,1.369,https://www.qiuxiaoce.com
+QXC-LG-92f06b91,Czech Liga,捷甲,Czech-Republic,552,2018-07-22,2026-12-14,2.649,0.4058,0.2554,0.3388,0.5036,0.5163,0.0797,320,1.584,1.212,https://www.qiuxiaoce.com
+QXC-LG-726a7438,Segunda Liga,葡甲,Portugal,541,2016-08-06,2026-12-29,2.431,0.3974,0.2736,0.329,0.4492,0.5065,0.0998,0,,,https://www.qiuxiaoce.com
 QXC-LG-ce556ddf,Emperor Cup,天皇杯,Japan,539,2012-10-10,2026-12-27,3.236,0.6234,0.1058,0.2709,0.6289,0.5102,0.0278,0,,,https://www.qiuxiaoce.com
 QXC-LG-8ccb7e05,UEFA Nations League,欧国联,World,526,2018-09-08,2026-11-17,2.536,0.4202,0.2548,0.3251,0.481,0.4696,0.1065,156,1.513,1.297,https://www.qiuxiaoce.com
 QXC-LG-923ce618,DFB Pokal,德国杯,Germany,516,2011-07-29,2026-12-02,3.645,0.3547,0.1105,0.5349,0.6957,0.5407,0.0194,24,1.506,1.983,https://www.qiuxiaoce.com
 QXC-LG-5722b812,Euro Championship,欧洲杯,World,477,2008-06-07,2024-07-14,2.822,0.4423,0.1992,0.3585,0.5304,0.457,0.0545,1,0.6,1.56,https://www.qiuxiaoce.com
 QXC-LG-dac9ab37,League Cup,英联杯,England,439,2011-08-09,2026-12-17,2.998,0.451,0.1777,0.3713,0.5604,0.5262,0.041,96,1.481,1.356,https://www.qiuxiaoce.com
-QXC-LG-3d93a05b,Challenger Pro League,比乙,Belgium,412,2016-09-25,2026-12-20,2.93,0.4296,0.2112,0.3592,0.5631,0.5413,0.0461,140,1.65,1.474,https://www.qiuxiaoce.com
-QXC-LG-f1d700a4,Super League 1,希腊超,Greece,407,2011-10-01,2026-12-23,2.55,0.4201,0.2875,0.2924,0.4717,0.4939,0.0934,152,1.517,1.064,https://www.qiuxiaoce.com
+QXC-LG-3d93a05b,Challenger Pro League,比乙,Belgium,412,2016-09-25,2026-12-20,2.93,0.4296,0.2112,0.3592,0.5631,0.5413,0.0461,142,1.646,1.481,https://www.qiuxiaoce.com
+QXC-LG-f1d700a4,Super League 1,希腊超,Greece,407,2011-10-01,2026-12-23,2.55,0.4201,0.2875,0.2924,0.4717,0.4939,0.0934,156,1.513,1.09,https://www.qiuxiaoce.com
 QXC-LG-8df32f01,Coppa Italia,意大利杯,Italy,377,2016-08-12,2026-12-16,2.95,0.6127,0.1777,0.2095,0.5915,0.5358,0.0584,7,1.251,1.003,https://www.qiuxiaoce.com
 QXC-LG-bea1c309,World Cup,世界杯,World,360,2010-06-11,2026-07-19,2.681,0.4333,0.225,0.3417,0.5083,0.5056,0.0833,104,1.529,1.074,https://www.qiuxiaoce.com
 QXC-LG-88698711,EFL Trophy,英锦赛,England,300,2011-08-30,2026-12-22,3.61,0.5133,0.17,0.3167,0.7133,0.6267,0.0267,33,2.06,1.551,https://www.qiuxiaoce.com
@@ -71,7 +71,7 @@ QXC-LG-02174d74,Úrvalsdeild,冰岛超,Iceland,171,2018-05-22,2026-10-24,3.971,0
 QXC-LG-8caeaee5,FA Cup,韩国杯,South-Korea,151,2019-03-27,2026-08-19,3.093,0.4768,0.1788,0.3444,0.6225,0.5563,0.0464,0,,,https://www.qiuxiaoce.com
 QXC-LG-4c11d055,World Cup - Qualification Europe,世欧预,World,150,2016-09-06,2026-03-31,3.34,0.5133,0.1733,0.3133,0.5867,0.4733,0.04,64,1.784,1.24,https://www.qiuxiaoce.com
 QXC-LG-51212aa3,1. Division,丹甲,Denmark,140,2011-09-18,2026-12-06,2.593,0.3571,0.3786,0.2643,0.4929,0.5786,0.1,0,,,https://www.qiuxiaoce.com
-QXC-LG-19e3d53f,Süper Lig,土超,Turkey,136,2026-08-14,2026-12-21,3.022,0.4706,0.1838,0.3456,0.6103,0.5074,0.0515,101,1.668,1.256,https://www.qiuxiaoce.com
+QXC-LG-19e3d53f,Süper Lig,土超,Turkey,136,2026-08-14,2026-12-21,3.022,0.4706,0.1838,0.3456,0.6103,0.5074,0.0515,104,1.663,1.264,https://www.qiuxiaoce.com
 QXC-LG-8ba04ce2,Derde Divisie,荷兰丁级联赛,Netherlands,128,2026-08-29,2026-12-19,3.406,0.4453,0.1484,0.4063,0.6641,0.6016,0.0234,0,,,https://www.qiuxiaoce.com
 QXC-LG-e4411c58,World Cup - U17,U17世界杯,World,113,2025-02-16,2026-12-13,3.434,0.4779,0.1681,0.354,0.6283,0.4602,0.0531,19,1.864,1.753,https://www.qiuxiaoce.com
 QXC-LG-ffa47c8a,Non League Premier - Southern South,英格兰南部超级联赛南区,England,112,2026-08-29,2026-12-28,3.295,0.4286,0.2589,0.3125,0.6875,0.6875,0.0625,0,,,https://www.qiuxiaoce.com
@@ -80,15 +80,15 @@ QXC-LG-f61e6e4a,Friendlies Women,女足国际友谊赛,World,104,2026-03-02,2026
 QXC-LG-547ff712,Africa Cup of Nations - Qualification,非洲杯预选赛,World,103,2026-03-25,2026-11-17,2.583,0.4757,0.233,0.2913,0.4563,0.4757,0.0583,48,1.451,1.05,https://www.qiuxiaoce.com
 QXC-LG-7217220c,Non League Premier - Southern Central,英格兰南部超级联赛中区,England,95,2026-08-31,2026-12-28,3.189,0.4421,0.2316,0.3263,0.6421,0.6316,0.0421,0,,,https://www.qiuxiaoce.com
 QXC-LG-38dadc62,Liga 1,印尼甲级联赛,Indonesia,92,2026-10-16,2026-12-28,2.826,0.5,0.2174,0.2826,0.5543,0.5109,0.0543,0,,,https://www.qiuxiaoce.com
+QXC-LG-ecf2a143,Persian Gulf Pro League,伊朗波斯湾职业联赛,Iran,91,2026-08-28,2026-12-29,1.934,0.2967,0.4505,0.2527,0.3516,0.4615,0.1978,0,,,https://www.qiuxiaoce.com
 QXC-LG-d1cb8b29,J3 League,日丙联赛,Japan,89,2026-09-05,2026-12-13,2.663,0.3933,0.2472,0.3596,0.5056,0.5393,0.0674,0,,,https://www.qiuxiaoce.com
-QXC-LG-ecf2a143,Persian Gulf Pro League,伊朗波斯湾职业联赛,Iran,89,2026-08-28,2026-12-25,1.933,0.2921,0.4607,0.2472,0.3483,0.4607,0.2022,0,,,https://www.qiuxiaoce.com
+QXC-LG-b824f69d,Iraqi League,伊拉克联赛,Iraq,89,2026-08-25,2026-12-29,2.169,0.3483,0.382,0.2697,0.3146,0.5056,0.1461,0,,,https://www.qiuxiaoce.com
 QXC-LG-b4d019fb,Non League Premier - Isthmian,英格兰依斯米安超级联赛,England,88,2026-09-12,2026-12-28,3.341,0.4205,0.25,0.3295,0.5795,0.5795,0.0227,0,,,https://www.qiuxiaoce.com
-QXC-LG-b824f69d,Iraqi League,伊拉克联赛,Iraq,88,2026-08-25,2026-12-26,2.17,0.3523,0.375,0.2727,0.3182,0.5,0.1477,0,,,https://www.qiuxiaoce.com
-QXC-LG-ba8e797f,Thai League 1,泰国超级联赛,Thailand,87,2026-04-29,2026-12-27,2.977,0.4253,0.2644,0.3103,0.5287,0.5977,0.046,28,1.551,1.181,https://www.qiuxiaoce.com
+QXC-LG-ba8e797f,Thai League 1,泰国超级联赛,Thailand,87,2026-04-29,2026-12-27,2.977,0.4253,0.2644,0.3103,0.5287,0.5977,0.046,31,1.538,1.129,https://www.qiuxiaoce.com
+QXC-LG-54752ea7,Division 1,沙特甲级联赛,Saudi-Arabia,87,2026-04-27,2026-12-29,2.989,0.4368,0.2414,0.3218,0.6092,0.5977,0.0345,0,,,https://www.qiuxiaoce.com
 QXC-LG-1ff45d88,Premier League 2 Division One,英超U21联赛,England,85,2026-05-08,2026-12-21,4.106,0.4353,0.2118,0.3529,0.8,0.7412,0.0118,0,,,https://www.qiuxiaoce.com
-QXC-LG-54752ea7,Division 1,沙特甲级联赛,Saudi-Arabia,84,2026-04-27,2026-12-28,2.976,0.4405,0.25,0.3095,0.6071,0.6071,0.0357,0,,,https://www.qiuxiaoce.com
 QXC-LG-3cb78393,CONCACAF Champions League,美冠杯,World,79,2016-03-16,2026-05-07,2.658,0.4557,0.2405,0.3038,0.481,0.3544,0.1139,33,1.739,1.207,https://www.qiuxiaoce.com
-QXC-LG-5f8bf161,Bundesliga,奥超,Austria,76,2026-07-31,2026-12-13,3.355,0.4342,0.2105,0.3553,0.6579,0.5921,0.0395,60,1.726,1.535,https://www.qiuxiaoce.com
+QXC-LG-5f8bf161,Bundesliga,奥超,Austria,76,2026-07-31,2026-12-13,3.355,0.4342,0.2105,0.3553,0.6579,0.5921,0.0395,63,1.715,1.55,https://www.qiuxiaoce.com
 QXC-LG-08d2d63f,FA Trophy,英格兰足总锦标,England,74,2026-08-29,2026-12-12,2.608,0.473,0.2162,0.3108,0.5135,0.473,0.0946,0,,,https://www.qiuxiaoce.com
 QXC-LG-eafe9b94,Primera División RFEF - Group 1,西班牙足协甲级联赛第1组,Spain,74,2026-10-03,2026-12-20,2.554,0.3243,0.3243,0.3514,0.4459,0.5405,0.0676,0,,,https://www.qiuxiaoce.com
 QXC-LG-301f65d6,UEFA U17 Championship - Qualification,欧洲U17锦标赛预选赛,World,74,2025-11-18,2026-11-17,4.23,0.5135,0.1622,0.3243,0.7162,0.4324,0.0676,0,,,https://www.qiuxiaoce.com
@@ -98,33 +98,33 @@ QXC-LG-b4da7714,Tercera División RFEF - Group 10,西班牙足协丙级联赛第
 QXC-LG-a5cf542f,Premier League Cup,英超联赛杯,England,68,2026-08-18,2026-12-22,3.515,0.3824,0.1324,0.4853,0.7059,0.6618,0.0,0,,,https://www.qiuxiaoce.com
 QXC-LG-e98308eb,Serie C - Girone C,意丙联赛C组,Italy,68,2026-09-07,2026-12-20,2.765,0.4559,0.3529,0.1912,0.5147,0.5441,0.0882,0,,,https://www.qiuxiaoce.com
 QXC-LG-6267d16c,Tercera División RFEF - Group 9,西班牙足协丙级联赛第9组,Spain,67,2024-05-12,2026-12-20,2.597,0.5522,0.2388,0.209,0.5075,0.4776,0.0597,0,,,https://www.qiuxiaoce.com
-QXC-LG-ca5d178f,3. Liga,德国丙级联赛,Germany,66,2026-10-09,2026-12-20,2.773,0.5606,0.1515,0.2879,0.5152,0.5152,0.0303,18,2.073,1.626,https://www.qiuxiaoce.com
+QXC-LG-ca5d178f,3. Liga,德国丙级联赛,Germany,66,2026-10-09,2026-12-20,2.773,0.5606,0.1515,0.2879,0.5152,0.5152,0.0303,21,2.154,1.627,https://www.qiuxiaoce.com
 QXC-LG-9eef2fe0,1. Division,塞浦路斯甲级联赛,Cyprus,66,2026-08-31,2026-12-21,2.652,0.5,0.2273,0.2727,0.4697,0.4697,0.0758,17,2.045,1.377,https://www.qiuxiaoce.com
 QXC-LG-a622ed63,Super League,乌兹别克斯坦超级联赛,Uzbekistan,66,2026-08-18,2026-12-12,2.561,0.3939,0.2424,0.3636,0.5606,0.5303,0.1212,0,,,https://www.qiuxiaoce.com
 QXC-LG-ea508601,Segunda División RFEF - Group 2,西班牙足协乙级联赛第2组,Spain,66,2026-10-04,2026-12-20,2.197,0.4545,0.3333,0.2121,0.3636,0.4545,0.0909,0,,,https://www.qiuxiaoce.com
 QXC-LG-63f94e67,Tweede Divisie,荷兰丙级联赛,Netherlands,65,2026-08-22,2026-12-19,3.246,0.4154,0.2154,0.3692,0.6462,0.7077,0.0,0,,,https://www.qiuxiaoce.com
 QXC-LG-a3e8829f,Copa America,美洲杯,World,64,2015-06-19,2024-07-15,2.375,0.4844,0.2813,0.2344,0.4219,0.4219,0.1094,32,1.302,1.138,https://www.qiuxiaoce.com
-QXC-LG-44bb567f,Primera División,玻利维亚甲级联赛,Bolivia,64,2026-07-26,2026-12-20,3.422,0.5,0.125,0.375,0.7188,0.6094,0.0313,25,1.837,1.29,https://www.qiuxiaoce.com
+QXC-LG-44bb567f,Primera División,玻利维亚甲级联赛,Bolivia,64,2026-07-26,2026-12-20,3.422,0.5,0.125,0.375,0.7188,0.6094,0.0313,28,1.794,1.282,https://www.qiuxiaoce.com
 QXC-LG-e4c380b5,Super League 2,希腊超级联赛2,Greece,64,2026-09-21,2026-12-21,2.313,0.4219,0.3594,0.2188,0.3281,0.4531,0.0938,0,,,https://www.qiuxiaoce.com
 QXC-LG-70b7006f,FIFA Club World Cup,世俱杯,World,63,2025-06-15,2025-07-13,3.095,0.4921,0.2063,0.3016,0.5556,0.4444,0.0952,0,,,https://www.qiuxiaoce.com
-QXC-LG-f676a3e1,Primera A,哥伦比亚甲级联赛,Colombia,63,2026-07-26,2026-12-17,2.381,0.4762,0.2698,0.254,0.4603,0.5079,0.0794,43,1.223,0.92,https://www.qiuxiaoce.com
+QXC-LG-f676a3e1,Primera A,哥伦比亚甲级联赛,Colombia,63,2026-07-26,2026-12-17,2.381,0.4762,0.2698,0.254,0.4603,0.5079,0.0794,45,1.211,0.941,https://www.qiuxiaoce.com
 QXC-LG-b0e8c5c2,V.League 1,越南超级联赛,Vietnam,61,2026-06-07,2026-12-26,2.689,0.4426,0.2131,0.3443,0.5246,0.5738,0.0656,0,,,https://www.qiuxiaoce.com
 QXC-LG-a9bab40e,J-League Cup,日联杯,Japan,60,2026-09-02,2026-11-15,3.083,0.3167,0.1167,0.5667,0.5667,0.5167,0.05,0,,,https://www.qiuxiaoce.com
-QXC-LG-b11559f6,Premier League,乌克兰超级联赛,Ukraine,60,2026-08-03,2026-12-14,2.433,0.5,0.2167,0.2833,0.4333,0.4,0.1,16,1.427,1.677,https://www.qiuxiaoce.com
-QXC-LG-03d6d923,Indian Super League,印度超级联赛,India,59,2026-05-05,2026-12-22,2.763,0.2542,0.339,0.4068,0.5085,0.5593,0.1186,23,1.36,1.735,https://www.qiuxiaoce.com
+QXC-LG-b11559f6,Premier League,乌克兰超级联赛,Ukraine,60,2026-08-03,2026-12-14,2.433,0.5,0.2167,0.2833,0.4333,0.4,0.1,19,1.304,1.678,https://www.qiuxiaoce.com
+QXC-LG-9910afae,Ligat Ha'al,以色列超级联赛,Israel,60,2026-08-29,2026-12-29,2.667,0.35,0.2667,0.3833,0.4833,0.5167,0.1167,18,1.707,1.418,https://www.qiuxiaoce.com
+QXC-LG-03d6d923,Indian Super League,印度超级联赛,India,59,2026-05-05,2026-12-22,2.763,0.2542,0.339,0.4068,0.5085,0.5593,0.1186,25,1.425,1.731,https://www.qiuxiaoce.com
 QXC-LG-edb41c30,Tercera División RFEF - Group 12,西班牙足协丙级联赛第12组,Spain,59,2021-05-30,2026-12-20,3.068,0.6102,0.2203,0.1695,0.6441,0.6271,0.0678,0,,,https://www.qiuxiaoce.com
 QXC-LG-5c1f0016,Tercera División RFEF - Group 16,西班牙足协丙级联赛第16组,Spain,59,2025-04-27,2026-12-20,2.898,0.3559,0.2203,0.4237,0.6102,0.5763,0.0678,0,,,https://www.qiuxiaoce.com
 QXC-LG-a4bd84b6,Tercera División RFEF - Group 17,西班牙足协丙级联赛第17组,Spain,58,2026-10-04,2026-12-20,2.569,0.569,0.3103,0.1207,0.4655,0.4828,0.1379,0,,,https://www.qiuxiaoce.com
-QXC-LG-13eb4158,Division Profesional - Clausura,巴拉圭甲级联赛,Paraguay,57,2026-07-24,2026-12-05,2.772,0.4386,0.193,0.3684,0.5614,0.5965,0.0175,32,1.408,1.208,https://www.qiuxiaoce.com
+QXC-LG-13eb4158,Division Profesional - Clausura,巴拉圭甲级联赛,Paraguay,57,2026-07-24,2026-12-05,2.772,0.4386,0.193,0.3684,0.5614,0.5965,0.0175,35,1.457,1.188,https://www.qiuxiaoce.com
 QXC-LG-934a5997,Tercera División RFEF - Group 4,西班牙足协丙级联赛第4组,Spain,57,2024-05-01,2026-12-20,3.474,0.5088,0.193,0.2982,0.7018,0.6842,0.0526,0,,,https://www.qiuxiaoce.com
 QXC-LG-79842b26,Tercera División RFEF - Group 15,西班牙足协丙级联赛第15组,Spain,57,2021-06-12,2026-12-20,2.439,0.4211,0.3509,0.2281,0.386,0.4386,0.1228,0,,,https://www.qiuxiaoce.com
-QXC-LG-9910afae,Ligat Ha'al,以色列超级联赛,Israel,56,2026-08-29,2026-12-21,2.625,0.3393,0.2857,0.375,0.4821,0.5179,0.125,18,1.707,1.418,https://www.qiuxiaoce.com
 QXC-LG-0ecfaf6f,Liga Pro,厄瓜多尔甲级联赛,Ecuador,55,2026-07-18,2026-12-13,2.745,0.3818,0.2182,0.4,0.5636,0.6182,0.0364,18,1.531,1.267,https://www.qiuxiaoce.com
-QXC-LG-3ff531ca,HNL,克罗地亚甲级联赛,Croatia,54,2026-07-31,2026-12-20,3.13,0.5,0.1667,0.3333,0.6481,0.5926,0.0185,37,1.451,1.365,https://www.qiuxiaoce.com
+QXC-LG-3ff531ca,HNL,克罗地亚甲级联赛,Croatia,54,2026-07-31,2026-12-20,3.13,0.5,0.1667,0.3333,0.6481,0.5926,0.0185,39,1.457,1.385,https://www.qiuxiaoce.com
+QXC-LG-8a7819af,Pro League,阿联酋职业联赛,United-Arab-Emirates,54,2026-08-16,2026-12-29,2.963,0.4444,0.2222,0.3333,0.5741,0.5926,0.0185,15,1.473,1.541,https://www.qiuxiaoce.com
 QXC-LG-dc33b4a9,Premyer Liqa,阿塞拜疆超级联赛,Azerbaijan,53,2026-08-15,2026-12-22,2.642,0.3585,0.3208,0.3208,0.4906,0.4528,0.1321,0,,,https://www.qiuxiaoce.com
 QXC-LG-4cc1e901,Leagues Cup,美墨联赛杯,World,53,2026-08-04,2026-09-07,2.943,0.6981,0.0,0.3019,0.6415,0.5094,0.0,1,4.09,1.2,https://www.qiuxiaoce.com
-QXC-LG-518515ed,Stars League,卡塔尔星联赛,Qatar,52,2026-08-27,2026-12-05,3.654,0.2885,0.2885,0.4231,0.7115,0.6538,0.1154,25,1.656,1.678,https://www.qiuxiaoce.com
+QXC-LG-518515ed,Stars League,卡塔尔星联赛,Qatar,52,2026-08-27,2026-12-05,3.654,0.2885,0.2885,0.4231,0.7115,0.6538,0.1154,26,1.66,1.662,https://www.qiuxiaoce.com
 QXC-LG-e9d3fd18,Tercera División RFEF - Group 3,西班牙足协丙级联赛第3组,Spain,52,2026-04-18,2026-12-18,2.904,0.4808,0.1923,0.3269,0.5769,0.4808,0.0577,0,,,https://www.qiuxiaoce.com
-QXC-LG-8a7819af,Pro League,阿联酋职业联赛,United-Arab-Emirates,51,2026-08-16,2026-12-25,2.98,0.4314,0.2353,0.3333,0.5686,0.6275,0.0196,15,1.473,1.541,https://www.qiuxiaoce.com
 QXC-LG-8cab49db,Taça de Portugal,葡萄牙杯,Portugal,50,2026-09-19,2026-12-17,2.56,0.46,0.06,0.48,0.46,0.42,0.04,1,1.19,1.44,https://www.qiuxiaoce.com
 QXC-LG-c88e28fe,Premier League,巴林超级联赛,Bahrain,50,2026-05-16,2026-12-27,3.06,0.3,0.28,0.42,0.52,0.52,0.08,0,,,https://www.qiuxiaoce.com
