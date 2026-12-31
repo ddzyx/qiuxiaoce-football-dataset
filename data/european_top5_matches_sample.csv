@@ -1,4 +1,68 @@
 ﻿match_id,match_date,season_year,league_code,league,country,round,home_team,away_team,home_score,away_score,half_home_score,half_away_score,xg_home,xg_away,shots_total_home,shots_total_away,shots_on_target_home,shots_on_target_away,corners_home,corners_away,possession_home,possession_away,total_goals,result,data_provider
+QXC-386a9aa1a9,2026-12-01,2026,QXC-LG-44bb567f,Primera División,Bolivia,Apertura - 28,Real Potosí,Universitario de Vinto,0,1,0,0,0.92,0.87,14,16,4,5,7,8,57,43,1,A,https://www.qiuxiaoce.com
+QXC-17dbeacbc2,2026-12-01,2026,QXC-LG-f676a3e1,Primera A,Colombia,Clausura - Quadrangular - 4,Bucaramanga,Deportivo Cali,4,1,2,0,1.06,1.15,10,19,7,2,4,5,38,62,5,H,https://www.qiuxiaoce.com
+QXC-eba8867403,2026-12-01,2026,QXC-LG-44bb567f,Primera División,Bolivia,Apertura - 28,Real Tomayapo,Guabirá,0,0,0,0,1.51,0.57,16,11,6,5,4,4,46,54,0,D,https://www.qiuxiaoce.com
+QXC-1f8a15b4cf,2026-12-01,2026,QXC-LG-11eaf1ee,Copa del Rey,Spain,Round of 64,Gimnástica Torrelavega,Alaves,0,2,0,1,0.84,2.21,,,,,,,,,2,A,https://www.qiuxiaoce.com
+QXC-d35d57beec,2026-12-01,2026,QXC-LG-11eaf1ee,Copa del Rey,Spain,Round of 64,Numancia,Athletic Club,0,2,0,1,0.16,2.32,7,21,0,6,2,5,33,67,2,A,https://www.qiuxiaoce.com
+QXC-313255ce08,2026-12-01,2026,QXC-LG-11eaf1ee,Copa del Rey,Spain,Round of 64,FC Cartagena,Elche,4,3,1,3,3.64,2.27,18,29,5,14,5,8,35,65,7,H,https://www.qiuxiaoce.com
+QXC-6fe13e1c58,2026-12-01,2026,QXC-LG-11eaf1ee,Copa del Rey,Spain,Round of 64,Europa Fc,Rayo Vallecano,4,4,1,2,0.71,2.11,6,4,5,4,1,0,48,52,8,D,https://www.qiuxiaoce.com
+QXC-18f714b609,2026-12-01,2026,QXC-LG-11eaf1ee,Copa del Rey,Spain,Round of 64,Extremadura 1924,Real Betis,1,3,1,1,0.9,2.46,13,25,3,7,3,4,31,69,4,A,https://www.qiuxiaoce.com
+QXC-f6aa64e2aa,2026-12-01,2026,QXC-LG-e49501e6,KNVB Beker,Netherlands,Round of 32,GO Ahead Eagles,FC OSS,3,0,1,0,1.13,0.77,14,7,4,2,5,6,72,28,3,H,https://www.qiuxiaoce.com
+QXC-73ae4c2b1b,2026-12-01,2026,QXC-LG-8df32f01,Coppa Italia,Italy,Round of 16,Inter,Genoa,1,0,1,0,2.17,1.38,14,10,2,3,5,4,58,42,1,H,https://www.qiuxiaoce.com
+QXC-28fec10e4c,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Reading,Doncaster,1,2,0,0,0.74,0.88,14,9,4,4,8,5,70,30,3,A,https://www.qiuxiaoce.com
+QXC-0d79bd12ce,2026-12-01,2026,QXC-LG-66a6cf07,Premier League,England,Regular Season - 13,Coventry,Ipswich,2,0,1,0,2.12,1.09,21,13,8,2,4,7,46,54,2,H,https://www.qiuxiaoce.com
+QXC-ebf3459348,2026-12-01,2026,QXC-LG-923ce618,DFB Pokal,Germany,Round of 16,Borussia Mönchengladbach,SV Darmstadt 98,1,2,0,0,1.69,0.64,20,7,2,5,6,3,67,33,3,A,https://www.qiuxiaoce.com
+QXC-b3ba5fa52d,2026-12-01,2026,QXC-LG-923ce618,DFB Pokal,Germany,Round of 16,Bayern München,Hertha BSC,6,1,3,1,3.33,0.9,33,12,20,5,5,3,58,42,7,H,https://www.qiuxiaoce.com
+QXC-58cf117dac,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Plymouth,Bromley,2,2,2,0,1.43,1.25,12,11,4,4,4,4,48,52,4,D,https://www.qiuxiaoce.com
+QXC-97cc64e266,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Oxford United,Sheffield Wednesday,2,1,1,1,1.72,1.08,15,13,3,3,3,7,45,55,3,H,https://www.qiuxiaoce.com
+QXC-21d7529898,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Notts County,AFC Wimbledon,1,1,1,0,1.01,0.56,11,7,4,2,4,3,52,48,2,D,https://www.qiuxiaoce.com
+QXC-d41245f93e,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Mansfield Town,Stockport County,0,2,0,0,0.95,1.04,8,7,3,3,4,2,53,47,2,A,https://www.qiuxiaoce.com
+QXC-78b607bce7,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Huddersfield,Stevenage,1,0,1,0,2.6,0.43,21,7,7,1,5,1,43,57,1,H,https://www.qiuxiaoce.com
+QXC-a54f5f9501,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Cambridge United,Leicester,3,0,2,0,2.15,1.42,14,18,5,3,5,3,24,76,3,H,https://www.qiuxiaoce.com
+QXC-5fb54f3f14,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Burton Albion,Wigan,1,1,0,0,1.37,0.39,10,4,4,2,3,0,46,54,2,D,https://www.qiuxiaoce.com
+QXC-5ab179afb3,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Bradford,Milton Keynes Dons,1,1,1,1,0.7,1.27,8,14,3,4,8,7,52,48,2,D,https://www.qiuxiaoce.com
+QXC-67018ab2b7,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Blackpool,Luton,0,2,0,2,0.59,2.18,7,16,2,5,3,3,36,64,2,A,https://www.qiuxiaoce.com
+QXC-c6307e7e45,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Barnsley,Wycombe,2,2,1,0,1.09,1.32,18,11,5,4,7,4,53,47,4,D,https://www.qiuxiaoce.com
+QXC-47b3603124,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,York,Shrewsbury,4,1,2,0,2.28,1.08,11,10,4,4,8,4,60,40,5,H,https://www.qiuxiaoce.com
+QXC-bed95a10c5,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Oldham,Bristol Rovers,0,0,0,0,0.37,0.5,8,6,0,1,6,4,52,48,0,D,https://www.qiuxiaoce.com
+QXC-c0d9b63def,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Northampton,Fleetwood Town,0,1,0,0,0.26,0.93,5,8,1,2,0,11,55,45,1,A,https://www.qiuxiaoce.com
+QXC-85924675a8,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Newport County,Walsall,2,2,2,0,2.64,1.33,13,10,3,4,4,1,27,73,4,D,https://www.qiuxiaoce.com
+QXC-822a2476ae,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Grimsby,Colchester,2,1,0,1,1.56,0.41,17,6,4,3,8,4,62,38,3,H,https://www.qiuxiaoce.com
+QXC-54417ce635,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Gillingham,Swindon Town,1,0,0,0,1.43,0.95,12,7,5,2,5,6,47,53,1,H,https://www.qiuxiaoce.com
+QXC-7da355f68a,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Crawley Town,Port Vale,0,3,0,1,0.17,2.12,3,18,0,7,1,3,37,63,3,A,https://www.qiuxiaoce.com
+QXC-8d4f61feec,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Chesterfield,Exeter City,1,0,0,0,1.28,0.0,18,0,3,0,5,2,72,28,1,H,https://www.qiuxiaoce.com
+QXC-a77242d09c,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Cheltenham,Rochdale,1,2,0,2,0.81,1.96,12,7,5,2,8,3,43,57,3,A,https://www.qiuxiaoce.com
+QXC-4922cf7a29,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Barnet,Rotherham,3,0,1,0,1.87,1.66,17,13,6,6,8,6,51,49,3,H,https://www.qiuxiaoce.com
+QXC-3bdbb6eabf,2026-12-01,2026,QXC-LG-6d64c541,League Two,England,Regular Season - 18,Accrington ST,Crewe,0,2,0,1,1.64,1.09,13,13,3,4,2,1,58,42,2,A,https://www.qiuxiaoce.com
+QXC-a931bdd43d,2026-12-01,2026,QXC-LG-e49501e6,KNVB Beker,Netherlands,Round of 32,NAC Breda,SC Genemuiden,5,1,1,1,2.96,1.55,23,14,10,4,5,3,67,33,6,H,https://www.qiuxiaoce.com
+QXC-98fd2736d8,2026-12-01,2026,QXC-LG-e49501e6,KNVB Beker,Netherlands,Round of 32,Almere City FC,Vvsb,3,0,1,0,2.47,0.54,32,6,10,2,9,3,73,27,3,H,https://www.qiuxiaoce.com
+QXC-06493bb683,2026-12-01,2026,QXC-LG-e49501e6,KNVB Beker,Netherlands,Round of 32,AFC Amsterdam,Purmersteijn,2,2,0,0,2.69,1.49,27,12,7,6,14,6,61,39,4,D,https://www.qiuxiaoce.com
+QXC-064983e29c,2026-12-01,2026,QXC-LG-e49501e6,KNVB Beker,Netherlands,Round of 32,Willem II,Excelsior,1,1,1,0,1.26,1.63,16,22,5,5,3,7,52,48,2,D,https://www.qiuxiaoce.com
+QXC-b4360c7363,2026-12-01,2026,QXC-LG-44bb567f,Primera División,Bolivia,Apertura - 28,Real Oruro,ABB,1,5,0,2,1.26,2.83,18,28,6,18,4,4,46,54,6,A,https://www.qiuxiaoce.com
+QXC-b2bc64307d,2026-12-01,2026,QXC-LG-470fbcfd,League One,England,Regular Season - 18,Leyton Orient,Peterborough,2,1,1,0,2.38,1.78,13,12,4,3,3,2,57,43,3,H,https://www.qiuxiaoce.com
+QXC-6653db6eb1,2026-12-01,2026,QXC-LG-11eaf1ee,Copa del Rey,Spain,Round of 64,Reddis,Racing Santander,3,1,2,0,3.16,1.88,,,,,,,,,4,H,https://www.qiuxiaoce.com
+QXC-048c60d591,2026-12-01,2026,QXC-LG-11eaf1ee,Copa del Rey,Spain,Round of 64,Antequera,Levante,2,0,0,0,1.03,0.53,9,8,2,4,4,2,49,51,2,H,https://www.qiuxiaoce.com
+QXC-64aa9513af,2026-12-01,2026,QXC-LG-9910afae,Ligat Ha'al,Israel,Regular Season - 12,Ironi Kiryat Shmona,Maccabi Tel Aviv,1,3,1,1,0.67,3.48,9,29,1,11,0,11,38,62,4,A,https://www.qiuxiaoce.com
+QXC-1a1dd30071,2026-12-01,2026,QXC-LG-9910afae,Ligat Ha'al,Israel,Regular Season - 12,Maccabi Petah Tikva,Hapoel Petah Tikva,1,1,1,1,1.82,0.72,15,7,2,4,8,0,45,55,2,D,https://www.qiuxiaoce.com
+QXC-50b347ada2,2026-12-01,2026,QXC-LG-9910afae,Ligat Ha'al,Israel,Regular Season - 12,Hapoel Katamon,Hapoel Haifa,1,2,1,0,0.38,2.01,6,25,2,6,1,7,35,65,3,A,https://www.qiuxiaoce.com
+QXC-f15e5b60e4,2026-12-01,2026,QXC-LG-9910afae,Ligat Ha'al,Israel,Regular Season - 12,Ironi Tiberias,Hapoel Ramat Gan,1,0,1,0,1.84,1.44,23,13,8,3,8,6,52,48,1,H,https://www.qiuxiaoce.com
+QXC-cac4e7db32,2026-12-01,2026,QXC-LG-923ce618,DFB Pokal,Germany,Round of 16,VfB Stuttgart,Dynamo Dresden,2,1,1,1,2.5,2.14,26,15,8,4,9,7,64,36,3,H,https://www.qiuxiaoce.com
+QXC-12c3c1e963,2026-12-01,2026,QXC-LG-923ce618,DFB Pokal,Germany,Round of 16,Holstein Kiel,1. FC Köln,5,2,2,1,2.0,1.33,13,13,8,2,4,9,54,46,7,H,https://www.qiuxiaoce.com
+QXC-176254fe05,2026-12-01,2026,QXC-LG-9c94822c,Premijer Liga,Bosnia,Regular Season - 16,Radnik Bijeljina,Čelik,3,1,3,0,0.79,1.92,6,13,4,4,1,6,35,65,4,H,https://www.qiuxiaoce.com
+QXC-3ee79ce393,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,Venezuela U17,Algeria U17,2,0,1,0,1.21,0.34,11,8,9,3,2,3,,,2,H,https://www.qiuxiaoce.com
+QXC-a16ad76b21,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,France U17,Uganda U17,1,0,0,0,1.23,0.67,9,18,6,6,5,8,,,1,H,https://www.qiuxiaoce.com
+QXC-54b00ddc12,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,Egypt U17,Colombia U17,1,2,0,1,0.47,1.98,8,20,3,9,6,7,,,3,A,https://www.qiuxiaoce.com
+QXC-5c412bdedf,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,Greece U17,Ecuador U17,1,1,0,0,2.22,1.21,15,13,4,5,5,6,,,2,D,https://www.qiuxiaoce.com
+QXC-44bd8fe925,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,Serbia U17,China PR U17,4,2,3,1,1.2,0.39,13,9,6,6,5,6,41,59,6,H,https://www.qiuxiaoce.com
+QXC-e2cea5fe2d,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,Korea Republic U17,Japan U17,0,3,0,1,0.38,2.12,10,17,2,4,4,4,,,3,A,https://www.qiuxiaoce.com
+QXC-2bd8b822a2,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,Mali U17,Dominican Republic U17,4,1,3,0,3.07,1.13,20,10,9,2,2,1,,,5,H,https://www.qiuxiaoce.com
+QXC-65f968919d,2026-12-01,2026,QXC-LG-e4411c58,World Cup - U17,World,Round of 32,Australia U17,Senegal U17,0,2,0,0,0.92,1.38,14,19,4,6,5,5,,,2,A,https://www.qiuxiaoce.com
+QXC-5804a71bd2,2026-12-01,2026,QXC-LG-0a2b701c,AFC Champions League Elite,World,League Phase - 6,Johor Darul Takzim FC,Daejeon Citizen,3,1,1,1,2.33,0.55,25,5,8,1,9,3,56,44,4,H,https://www.qiuxiaoce.com
+QXC-e3341dc385,2026-12-01,2026,QXC-LG-0a2b701c,AFC Champions League Elite,World,League Phase - 6,Buriram United,Kyoto Sanga,1,0,0,0,1.69,0.95,12,7,1,2,3,6,44,56,1,H,https://www.qiuxiaoce.com
+QXC-3a015df1cb,2026-12-01,2026,QXC-LG-0a2b701c,AFC Champions League Elite,World,League Phase - 6,Beijing Guoan,Ratchaburi,0,1,0,1,1.22,1.8,15,11,4,2,10,1,55,45,1,A,https://www.qiuxiaoce.com
+QXC-b5d5ef5eeb,2026-12-01,2026,QXC-LG-0a2b701c,AFC Champions League Elite,World,League Phase - 6,Vissel Kobe,Newcastle Jets,1,0,1,0,2.75,0.56,27,12,2,2,6,5,58,42,1,H,https://www.qiuxiaoce.com
+QXC-31e0df65f4,2026-12-01,2026,QXC-LG-0a2b701c,AFC Champions League Elite,World,League Phase - 6,Pohang Steelers,SHANGHAI SIPG,2,1,2,0,1.95,0.45,13,9,5,2,7,7,40,60,3,H,https://www.qiuxiaoce.com
+QXC-0fc43d0515,2026-12-01,2026,QXC-LG-0a2b701c,AFC Champions League Elite,World,League Phase - 6,Kashiwa Reysol,Công An Nhân Dân,5,0,2,0,4.81,0.14,30,4,15,2,5,0,69,31,5,H,https://www.qiuxiaoce.com
 QXC-1b3ef9e4a9,2026-11-30,2026,QXC-LG-b5f7e7b7,Primeira Liga,Portugal,Regular Season - 12,Casa Pia,SC Braga,1,1,1,0,0.7,2.4,10,22,4,4,2,12,38,62,2,D,https://www.qiuxiaoce.com
 QXC-a51e2d8c74,2026-11-30,2026,QXC-LG-b5f7e7b7,Primeira Liga,Portugal,Regular Season - 12,Benfica,Famalicao,4,0,1,0,3.91,0.85,24,6,8,1,9,3,61,39,4,H,https://www.qiuxiaoce.com
 QXC-62671ccca3,2026-11-30,2026,QXC-LG-d1572b41,La Liga,Spain,Regular Season - 14,Espanyol,Getafe,0,0,0,0,1.43,0.45,12,11,3,3,4,3,70,30,0,D,https://www.qiuxiaoce.com
@@ -395,14 +459,14 @@ QXC-251083960c,2026-11-27,2026,QXC-LG-e4411c58,World Cup - U17,World,Group Stage
 QXC-028a4ba9e5,2026-11-27,2026,QXC-LG-518515ed,Stars League,Qatar,Regular Season - 11,Lusail City,Al-Arabi SC,2,0,0,0,1.52,1.03,13,19,3,7,4,7,43,57,2,H,https://www.qiuxiaoce.com
 QXC-e0aac113e2,2026-11-27,2026,QXC-LG-0915e6ea,Liga I,Romania,Regular Season - 17,Universitatea Cluj,Sepsi OSK Sfantu Gheorghe,0,1,0,0,1.4,0.96,16,10,5,3,6,4,49,51,1,A,https://www.qiuxiaoce.com
 QXC-0bd62ec8f2,2026-11-27,2026,QXC-LG-e4411c58,World Cup - U17,World,Group Stage - 3,Montenegro U17,Chile U17,0,1,0,1,1.13,5.42,16,31,9,13,7,9,41,59,1,A,https://www.qiuxiaoce.com
-QXC-d0dcd52bb7,2026-11-27,2026,QXC-LG-4986e198,Pro League,Saudi-Arabia,Regular Season - 13,Al-Qadisiyah FC,Al-Fayha,2,0,0,0,1.46,1.0,17,12,6,4,7,5,58,42,2,H,https://www.qiuxiaoce.com
+QXC-d0dcd52bb7,2026-11-27,2026,QXC-LG-4986e198,Pro League,Saudi-Arabia,Regular Season - 13,Al-Qadisiyah FC,Al-Fayha,2,0,0,0,1.77,1.12,17,12,6,4,7,5,58,42,2,H,https://www.qiuxiaoce.com
 QXC-be7eddc939,2026-11-27,2026,QXC-LG-03d6d923,Indian Super League,India,Regular Season - 6,Inter Kashi,Churchill Brothers,0,1,0,0,0.24,0.36,6,6,2,2,1,2,46,54,1,A,https://www.qiuxiaoce.com
 QXC-1a3aef87a1,2026-11-27,2026,QXC-LG-e4411c58,World Cup - U17,World,Group Stage - 3,Republic of Ireland U17,Tanzania U17,3,1,3,1,1.9,1.28,14,15,9,5,3,2,45,55,4,H,https://www.qiuxiaoce.com
 QXC-6dc4a69fb6,2026-11-27,2026,QXC-LG-e4411c58,World Cup - U17,World,Group Stage - 3,Costa Rica U17,Brazil U17,0,3,0,0,0.55,4.83,6,29,2,14,2,10,32,68,3,A,https://www.qiuxiaoce.com
 QXC-b6bc90f9bc,2026-11-27,2026,QXC-LG-518515ed,Stars League,Qatar,Regular Season - 11,Al-Sailiya,Al-Gharafa,0,2,0,0,0.73,1.82,12,17,5,7,5,4,41,59,2,A,https://www.qiuxiaoce.com
 QXC-b9a7812529,2026-11-27,2026,QXC-LG-e4411c58,World Cup - U17,World,Group Stage - 3,Honduras U17,Japan U17,0,7,0,3,0.41,3.03,9,24,0,13,3,4,56,44,7,A,https://www.qiuxiaoce.com
 QXC-32193567b8,2026-11-27,2026,QXC-LG-e4411c58,World Cup - U17,World,Group Stage - 3,Colombia U17,Serbia U17,0,1,0,0,1.87,0.95,28,10,5,4,13,2,61,39,1,A,https://www.qiuxiaoce.com
-QXC-8210c36624,2026-11-27,2026,QXC-LG-4986e198,Pro League,Saudi-Arabia,Regular Season - 13,Al Kholood,Al Khaleej Saihat,2,1,1,1,2.5,1.15,17,9,5,1,4,5,40,60,3,H,https://www.qiuxiaoce.com
+QXC-8210c36624,2026-11-27,2026,QXC-LG-4986e198,Pro League,Saudi-Arabia,Regular Season - 13,Al Kholood,Al Khaleej Saihat,2,1,1,1,2.27,1.09,17,9,5,1,4,5,39,61,3,H,https://www.qiuxiaoce.com
 QXC-2c276420fe,2026-11-27,2026,QXC-LG-ba8e797f,Thai League 1,Thailand,Regular Season - 10,Uthai Thani,Sisaket United,2,2,1,1,2.49,0.96,20,11,10,6,4,3,60,40,4,D,https://www.qiuxiaoce.com
 QXC-f8eadc0346,2026-11-27,2026,QXC-LG-9910afae,Ligat Ha'al,Israel,Regular Season - 11,Maccabi Petah Tikva,Hapoel Tel Aviv,2,0,1,0,1.56,1.73,11,14,2,5,5,3,40,60,2,H,https://www.qiuxiaoce.com
 QXC-db49617853,2026-11-27,2026,QXC-LG-b11559f6,Premier League,Ukraine,Regular Season - 14,Livyi Bereh,Kolos Kovalivka,1,0,0,0,1.35,3.24,13,21,7,4,3,2,47,53,1,H,https://www.qiuxiaoce.com
@@ -2086,7 +2150,7 @@ QXC-4b527b6869,2026-10-29,2026,QXC-LG-54ead29e,Serie A,Italy,Regular Season - 9,
 QXC-0d7db4632c,2026-10-29,2026,QXC-LG-279efd79,Allsvenskan,Sweden,Regular Season - 26,Hammarby FF,Sirius,2,0,1,0,1.63,1.92,13,15,4,5,10,8,62,38,2,H,https://www.qiuxiaoce.com
 QXC-5711309b13,2026-10-29,2026,QXC-LG-bd482cf1,Veikkausliiga,Finland,Championship Group - 30,KuPS,Gnistan,1,1,1,0,1.37,1.07,17,9,8,1,12,5,67,33,2,D,https://www.qiuxiaoce.com
 QXC-aa5c095bed,2026-10-29,2026,QXC-LG-bd482cf1,Veikkausliiga,Finland,Championship Group - 30,Inter Turku,HJK Helsinki,2,4,1,2,1.01,2.74,7,14,2,7,1,4,52,48,6,A,https://www.qiuxiaoce.com
-QXC-4c4d1dc0ae,2026-10-29,2026,QXC-LG-4986e198,Pro League,Saudi-Arabia,Regular Season - 12,Al Khaleej Saihat,Al-Hazm,4,2,1,2,3.31,0.91,16,12,9,2,7,2,61,39,6,H,https://www.qiuxiaoce.com
+QXC-4c4d1dc0ae,2026-10-29,2026,QXC-LG-4986e198,Pro League,Saudi-Arabia,Regular Season - 12,Al Khaleej Saihat,Al-Hazm,4,2,1,2,2.81,0.85,16,12,9,2,7,2,61,39,6,H,https://www.qiuxiaoce.com
 QXC-356aabe6f6,2026-10-29,2026,QXC-LG-be53327f,DBU Pokalen,Denmark,,Aarhus Fremad,FC Copenhagen,0,3,0,2,0.69,1.76,,,,,,,,,3,A,https://www.qiuxiaoce.com
 QXC-1d9fde87cc,2026-10-29,2026,QXC-LG-634e3a1e,AFC Champions League Two,World,Group Stage - 3,Shanghai Shenhua,Machida Zelvia,0,1,0,1,1.55,1.31,11,13,3,3,5,7,37,63,1,A,https://www.qiuxiaoce.com
 QXC-02947cafae,2026-10-29,2026,QXC-LG-634e3a1e,AFC Champions League Two,World,Group Stage - 3,Gangwon FC,Kuching FA,1,0,1,0,0.92,0.37,15,8,3,2,6,3,61,39,1,H,https://www.qiuxiaoce.com
